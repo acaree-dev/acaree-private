@@ -122,7 +122,7 @@ export default function PortfolioPage() {
               },
               {
                 heading: 'Solution',
-                body: 'We built a V1 MVP, launched and kept improving in the background without interrupting users.',
+                body: 'We built a V1 MVP, launched and kept improving in the background without interrupting users',
               },
               {
                 heading: 'Result',
