@@ -32,12 +32,6 @@ export function SiteFooter() {
               Your embedded tech team from day one. We build, launch, and scale your startup&apos;s
               product — as your fractional CTO and full-stack engineering crew.
             </p>
-            <a
-              href="mailto:hello@acaree.co"
-              className="mt-4 inline-block text-sm font-medium text-foreground hover:text-primary"
-            >
-              hello@acaree.co
-            </a>
           </div>
 
           {columns.map((col) => (
@@ -64,7 +58,7 @@ export function SiteFooter() {
             © {new Date().getFullYear()} Acaree. All rights reserved.
           </p>
           <div className="flex items-center gap-5 text-xs text-muted-foreground">
-            <Link href="/contact" className="hover:text-foreground">
+            <Link href="https://linkedin.com/company/acaree" className="hover:text-foreground">
               LinkedIn
             </Link>
             <Link href="/referral" className="hover:text-foreground">
