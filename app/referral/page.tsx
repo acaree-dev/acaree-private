@@ -142,7 +142,7 @@ export default function ReferralPage() {
                 <li>You get a reward for helping someone build something real</li>
               </ul>
               
-              {/* Add a CTA button here too */}
+              {/* Add a direct CTA button here too for better UX */}
               <div className="mt-8">
                 <Link
                   href="/referral/submit"
@@ -173,7 +173,7 @@ export default function ReferralPage() {
 
       <CtaBand 
         title="Know someone building something big?" 
-        ctaLabel="Submit a referral" 
+        ctaLabel="Submit a referral"
         ctaHref="/referral/submit"
       />
     </main>
