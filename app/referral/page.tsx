@@ -3,6 +3,7 @@ import { Share2, FileSignature, BadgeDollarSign } from 'lucide-react'
 import { PageHero } from '@/components/page-hero'
 import { CtaBand } from '@/components/cta-band'
 import { Container, SectionLabel } from '@/components/section'
+import { ReferralForm } from '@/components/referral/referral-form'
 
 export const metadata: Metadata = {
   title: 'Refer a Founder — Acaree Referral Program',
@@ -154,6 +155,24 @@ export default function ReferralPage() {
                 ))}
               </ul>
             </div>
+          </div>
+        </Container>
+      </section>
+
+      {/* Referral Form Section */}
+      <section className="py-20 sm:py-28 bg-background">
+        <Container>
+          <div className="max-w-3xl mx-auto">
+            <div className="text-center mb-12">
+              <SectionLabel>Submit a referral</SectionLabel>
+              <h2 className="mt-6 text-balance font-display text-3xl font-semibold tracking-tight sm:text-4xl">
+                Refer a founder and earn rewards
+              </h2>
+              <p className="mt-4 text-muted-foreground">
+                Fill out the form below and we&apos;ll take it from there.
+              </p>
+            </div>
+            <ReferralForm />
           </div>
         </Container>
       </section>
