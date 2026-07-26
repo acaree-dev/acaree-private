@@ -22,6 +22,14 @@ export const metadata: Metadata = {
   description:
     'Acaree is an embedded tech partner for early-stage startups. We build, launch, and scale your product — as your fractional CTO and full-stack engineering team.',
   generator: 'v0.app',
+  icons: {
+    icon: [
+      { url: '/Acaree-Transparent.png', sizes: 'any', type: 'image/png' },
+    ],
+    apple: [
+      { url: '/Acaree-Transparent.png', sizes: '180x180', type: 'image/png' },
+    ],
+  },
 }
 
 export const viewport: Viewport = {
