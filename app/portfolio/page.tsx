@@ -35,7 +35,7 @@ const projects = [
     name: 'PMM Property Management',
     industry: 'PropTech',
     built: 'Full-stack build + fractional CTO',
-    outcome: 'Coming soon',
+    outcome: 'Secured a contract with the local government',
     quote: 'Excellent work despite first time venturing into PropTech',
   },
   {
