@@ -12,9 +12,9 @@ export const metadata: Metadata = {
 }
 
 const altContacts = [
-  { icon: Mail, label: 'Email', value: 'hello@acaree.co', href: 'mailto:hello@acaree.co' },
-  { icon: Link2, label: 'LinkedIn', value: 'Follow along', href: '#' },
-  { icon: CalendarClock, label: 'Schedule a call', value: 'Book a time', href: '#' },
+  { icon: Mail, label: 'Email', value: 'ak@acaree.co', href: 'mailto:ak@acaree.co' },
+  { icon: Link2, label: 'LinkedIn', value: 'Follow along', href: 'https://linkedin.com/company/acaree' },
+  { icon: CalendarClock, label: 'Schedule a call', value: 'Book a time', href: 'https://cal.com/acaree' },
 ]
 
 export default function ContactPage() {
