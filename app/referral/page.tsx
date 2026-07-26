@@ -1,9 +1,9 @@
 import type { Metadata } from 'next'
-import { Share2, FileSignature, BadgeDollarSign } from 'lucide-react'
+import Link from 'next/link'
+import { Share2, FileSignature, BadgeDollarSign, ArrowRight } from 'lucide-react'
 import { PageHero } from '@/components/page-hero'
 import { CtaBand } from '@/components/cta-band'
 import { Container, SectionLabel } from '@/components/section'
-import { ReferralForm } from '@/components/referral/referral-form'
 
 export const metadata: Metadata = {
   title: 'Refer a Founder — Acaree Referral Program',
@@ -57,6 +57,7 @@ export default function ReferralPage() {
         title="Know a founder who needs a tech partner?"
         subtitle="Refer them to Acaree. If they become a client, you get rewarded. Simple, transparent, and generous."
         ctaLabel="Start referring"
+        ctaHref="/referral/submit"
       />
 
       <section className="py-20 sm:py-28">
@@ -140,6 +141,17 @@ export default function ReferralPage() {
                 <li>We treat every founder with respect — no hard sells, no games</li>
                 <li>You get a reward for helping someone build something real</li>
               </ul>
+              
+              {/* Add a CTA button here too */}
+              <div className="mt-8">
+                <Link
+                  href="/referral/submit"
+                  className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-colors hover:bg-secondary"
+                >
+                  Submit a referral
+                  <ArrowRight className="size-4" />
+                </Link>
+              </div>
             </div>
             <div className="rounded-2xl border border-border bg-secondary/30 p-7">
               <SectionLabel>Fine print (simple &amp; fair)</SectionLabel>
@@ -159,25 +171,11 @@ export default function ReferralPage() {
         </Container>
       </section>
 
-      {/* Referral Form Section */}
-      <section className="py-20 sm:py-28 bg-background">
-        <Container>
-          <div className="max-w-3xl mx-auto">
-            <div className="text-center mb-12">
-              <SectionLabel>Submit a referral</SectionLabel>
-              <h2 className="mt-6 text-balance font-display text-3xl font-semibold tracking-tight sm:text-4xl">
-                Refer a founder and earn rewards
-              </h2>
-              <p className="mt-4 text-muted-foreground">
-                Fill out the form below and we&apos;ll take it from there.
-              </p>
-            </div>
-            <ReferralForm />
-          </div>
-        </Container>
-      </section>
-
-      <CtaBand title="Know someone building something big?" ctaLabel="Submit a referral" />
+      <CtaBand 
+        title="Know someone building something big?" 
+        ctaLabel="Submit a referral" 
+        ctaHref="/referral/submit"
+      />
     </main>
   )
 }
