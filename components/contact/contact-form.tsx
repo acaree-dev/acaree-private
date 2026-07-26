@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import { CheckCircle2 } from 'lucide-react'
+import { createClient } from '@/lib/supabase/client'   // adjust path as needed
 
 const stages = ['Idea', 'MVP', 'Launched', 'Scaling']
 const needs = ['MVP', 'Fractional CTO', 'Scaling', 'Hiring', 'Other']
@@ -11,10 +12,44 @@ const fieldClass =
 
 export function ContactForm() {
   const [submitted, setSubmitted] = useState(false)
+  const [isLoading, setIsLoading] = useState(false)
+  const [error, setError] = useState<string | null>(null)
 
-  function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
-    setSubmitted(true)
+    setError(null)
+    setIsLoading(true)
+
+    const form = e.currentTarget
+    const formData = new FormData(form)
+
+    const payload = {
+      name: formData.get('name') as string,
+      company: formData.get('company') as string,
+      email: formData.get('email') as string,
+      stage: formData.get('stage') as string,
+      need: formData.get('need') as string,
+      budget: formData.get('budget') as string,
+      message: formData.get('message') as string,
+      created_at: new Date().toISOString(),
+    }
+
+    try {
+      const supabase = createClient()
+      const { error: insertError } = await supabase
+        .from('contacts')   // table name
+        .insert([payload])
+
+      if (insertError) throw insertError
+
+      setSubmitted(true)
+      form.reset()          // optional: clear fields after success
+    } catch (err: any) {
+      console.error('Submission error:', err)
+      setError(err.message || 'Something went wrong. Please try again.')
+    } finally {
+      setIsLoading(false)
+    }
   }
 
   if (submitted) {
@@ -38,10 +73,8 @@ export function ContactForm() {
   }
 
   return (
-    <form
-      onSubmit={handleSubmit}
-      className="rounded-2xl border border-border bg-card p-6 sm:p-8"
-    >
+    <form onSubmit={handleSubmit} className="rounded-2xl border border-border bg-card p-6 sm:p-8">
+      {/* All your existing fields – keep them as they are */}
       <div className="grid gap-5 sm:grid-cols-2">
         <div className="flex flex-col gap-2">
           <label htmlFor="name" className="text-sm font-medium">
@@ -108,12 +141,7 @@ export function ContactForm() {
         <label htmlFor="budget" className="text-sm font-medium">
           Your budget range <span className="text-muted-foreground">(optional)</span>
         </label>
-        <input
-          id="budget"
-          name="budget"
-          className={fieldClass}
-          placeholder="e.g. $10k–$25k"
-        />
+        <input id="budget" name="budget" className={fieldClass} placeholder="e.g. $10k–$25k" />
       </div>
 
       <div className="mt-5 flex flex-col gap-2">
@@ -130,12 +158,21 @@ export function ContactForm() {
         />
       </div>
 
+      {/* Submit button with loading state */}
       <button
         type="submit"
-        className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-colors hover:bg-secondary sm:w-auto"
+        disabled={isLoading}
+        className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-colors hover:bg-secondary disabled:opacity-60 sm:w-auto"
       >
-        Send message
+        {isLoading ? 'Sending...' : 'Send message'}
       </button>
+
+      {/* Error display */}
+      {error && (
+        <p className="mt-4 text-sm text-red-500" role="alert">
+          {error}
+        </p>
+      )}
     </form>
   )
 }
