@@ -11,54 +11,54 @@ export const metadata: Metadata = {
 
 const projects = [
   {
-    name: 'Ledgerline',
-    industry: 'Fintech',
-    built: 'Full-stack MVP + fractional CTO',
-    outcome: 'Raised $500K pre-seed',
-    quote: 'They took us from a Figma file to a funded product in eight weeks.',
+    name: 'Carepro',
+    industry: 'HealthTech',
+    built: 'Full-stack build + fractional CTO',
+    outcome: 'Served 32K+ users',
+    quote: 'Their grasp of the product and speed were impeccable, even during peak pandemic.',
   },
   {
-    name: 'Caretrace',
+    name: 'PracticeFlow',
     industry: 'HealthTech',
-    built: 'Web + mobile app, HIPAA-ready backend',
-    outcome: 'Launched in 6 weeks, 200+ users month one',
+    built: 'Full-stack build, HIPAA-ready backend',
+    outcome: 'MVP launched in 16 weeks to 800+ users',
     quote: 'Acaree understood compliance and velocity — a rare combination.',
   },
   {
-    name: 'Stackwise',
+    name: 'StockUp',
     industry: 'B2B SaaS',
-    built: 'Architecture rebuild + scaling',
+    built: 'Architecture scaling',
     outcome: 'Series A technical due diligence passed',
     quote: 'They hardened our product without breaking a single release.',
   },
   {
-    name: 'Fieldnote',
-    industry: 'Climate Tech',
-    built: 'MVP + data pipeline',
-    outcome: 'Secured design partners and grant funding',
-    quote: 'A senior team that shipped like founders, not contractors.',
+    name: 'PMM Property Management',
+    industry: 'PropTech',
+    built: 'Full-stack build + fractional CTO',
+    outcome: 'Coming soon',
+    quote: 'Excellent work despite first time venturing into PropTech',
   },
   {
-    name: 'Rally',
-    industry: 'Marketplace',
-    built: 'Full product + team hiring',
-    outcome: 'Handed over to in-house team smoothly',
-    quote: 'The transition to our own engineers was seamless.',
+    name: 'Akture',
+    industry: 'SportsTech',
+    built: 'Full-stack build',
+    outcome: 'Scaling successfully 3 years in',
+    quote: '-',
   },
   {
-    name: 'Northloop',
-    industry: 'Logistics',
-    built: 'API platform + integrations',
-    outcome: 'Scaled to 10x order volume',
-    quote: 'Our infrastructure finally kept pace with growth.',
+    name: 'Stealth',
+    industry: 'EdTech',
+    built: 'Full-stack build + fractional CTO',
+    outcome: 'Coming soon',
+    quote: '-',
   },
 ]
 
 const stats = [
-  { value: '40+', label: 'Startups launched' },
-  { value: '55', label: 'MVPs built' },
-  { value: '$25M+', label: 'In client funding raised' },
-  { value: '95%', label: 'Client retention rate' },
+  { value: '10+', label: 'Startups launched' },
+  { value: '50+', label: 'Startups assessed' },
+  { value: '$5M+', label: 'In client funding raised' },
+  { value: '98%', label: 'Client retention rate' },
 ]
 
 export default function PortfolioPage() {
@@ -112,21 +112,21 @@ export default function PortfolioPage() {
         <Container>
           <SectionLabel>Case study</SectionLabel>
           <h2 className="mt-6 font-display text-3xl font-semibold tracking-tight sm:text-4xl">
-            Ledgerline
+            Carepro
           </h2>
           <div className="mt-10 grid gap-6 lg:grid-cols-3">
             {[
               {
                 heading: 'Challenge',
-                body: 'Non-technical founder needed an MVP to pitch investors within 8 weeks.',
+                body: 'Urgent need of a platform to connect doctors with patients with minimal learning curve during peak pandemic',
               },
               {
                 heading: 'Solution',
-                body: 'We built a full-stack MVP, provided fractional CTO guidance, and helped them prepare an investor-ready technical narrative.',
+                body: 'We built a V1 MVP, launched and kept improving in the background without interrupting users.',
               },
               {
                 heading: 'Result',
-                body: 'Launched in 6 weeks, acquired 200+ users in month one, and raised a $500K pre-seed round.',
+                body: 'MVP V1 launched within 60 days, serving 32K+ users across its lifetime',
               },
             ].map((block) => (
               <div key={block.heading} className="rounded-2xl border border-border bg-background p-7">
@@ -139,7 +139,7 @@ export default function PortfolioPage() {
           </div>
           <blockquote className="mt-8 max-w-3xl text-pretty text-lg font-medium leading-relaxed text-foreground">
             “Acaree was the technical co-founder we couldn&apos;t find anywhere else. They built
-            fast, thought long-term, and got us funded.”
+            fast, thought long-term, and got us an even better product than we anticipated.”
           </blockquote>
         </Container>
       </section>
