@@ -6,45 +6,43 @@ export function Hero() {
   return (
     <section className="relative overflow-hidden">
       {/* Layer 1: Animated grid background - furthest back */}
-      <div className="animated-grid absolute inset-0" style={{ zIndex: 0 }} aria-hidden="true" />
+      <div className="animated-grid absolute inset-0 -z-10" aria-hidden="true" />
 
-      {/* Layer 2: Pulse orbs - just above the grid */}
+      {/* Layer 2: Pulse orbs - behind content but above grid */}
       <div
         aria-hidden="true"
         className="orb-pulse pointer-events-none absolute left-1/4 top-[8rem] size-72 rounded-full bg-primary/30 blur-3xl"
-        style={{ zIndex: 1, animationDelay: '0s' }}
+        style={{ animationDelay: '0s' }}
       />
       <div
         aria-hidden="true"
         className="orb-pulse pointer-events-none absolute bottom-1/4 right-1/4 size-96 rounded-full bg-accent/20 blur-3xl"
-        style={{ zIndex: 1, animationDelay: '-3s' }}
+        style={{ animationDelay: '-3s' }}
       />
       <div
         aria-hidden="true"
         className="orb-pulse pointer-events-none absolute left-1/2 top-1/2 size-64 -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/15 blur-3xl"
-        style={{ zIndex: 1, animationDelay: '-6s' }}
+        style={{ animationDelay: '-6s' }}
       />
 
-      {/* Layer 3: Hero abstract image */}
+      {/* Layer 3: Hero abstract image - with negative z-index */}
       <Image
         src="/hero-abstract.png"
         alt=""
         fill
         priority
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 object-cover opacity-40"
-        style={{ zIndex: 2 }}
+        className="pointer-events-none absolute inset-0 object-cover opacity-40 -z-10"
       />
 
-      {/* Layer 4: Gradient overlay - above image but below content */}
+      {/* Layer 4: Gradient overlay - with negative z-index */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-gradient-to-b from-background/60 via-background/80 to-background"
-        style={{ zIndex: 3 }}
+        className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-b from-background/60 via-background/80 to-background"
       />
 
       {/* Layer 5: Content - highest */}
-      <Container className="relative py-24 sm:py-32 lg:py-40" style={{ zIndex: 4 }}>
+      <Container className="relative py-24 sm:py-32 lg:py-40">
         <div className="max-w-3xl">
           <SectionLabel>Embedded tech partner</SectionLabel>
           <h1 className="mt-6 text-balance font-display text-4xl font-semibold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
