@@ -5,6 +5,26 @@ import { Container, SectionLabel } from '@/components/section'
 export function Hero() {
   return (
     <section className="relative overflow-hidden">
+      {/* Animated grid background */}
+      <div className="animated-grid absolute inset-0 -z-10" aria-hidden="true" />
+
+      {/* Floating pulse orbs */}
+      <div
+        aria-hidden="true"
+        className="orb-pulse pointer-events-none absolute left-1/4 top-[-8rem] size-72 rounded-full bg-primary/20 blur-3xl"
+        style={{ animationDelay: '0s' }}
+      />
+      <div
+        aria-hidden="true"
+        className="orb-pulse pointer-events-none absolute bottom-1/4 right-1/4 size-96 rounded-full bg-accent/10 blur-3xl"
+        style={{ animationDelay: '-3s' }}
+      />
+      <div
+        aria-hidden="true"
+        className="orb-pulse pointer-events-none absolute left-1/2 top-1/2 size-64 -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/10 blur-3xl"
+        style={{ animationDelay: '-6s' }}
+      />
+
       <Image
         src="/hero-abstract.png"
         alt=""
