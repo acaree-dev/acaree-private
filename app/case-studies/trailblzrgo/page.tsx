@@ -26,7 +26,7 @@ export default function CaseStudyPage() {
           <div className="max-w-3xl">
             <SectionLabel>Case Study</SectionLabel>
             <h1 className="mt-6 text-balance font-display text-4xl font-semibold leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">
-              Technical Due Diligence &amp; Portfolio Strengthening for TrailblzrGO
+              Technical Due Diligence &amp; Portfolio Strengthening for TGO
             </h1>
             <p className="mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-muted-foreground">
               How we helped an accelerator uncover critical tech red flags, save over $225,000 in 
@@ -63,7 +63,7 @@ export default function CaseStudyPage() {
             </h2>
             <div className="mt-6 space-y-4 text-base leading-relaxed text-muted-foreground">
               <p>
-                TrailblzrGO, an accelerator program, was preparing investment decisions across a 
+                TGO, an accelerator program, was preparing investment decisions across a 
                 cohort of 13 early-stage startups. While the team had thoroughly vetted founders, 
                 markets, and traction, they lacked deep technical visibility into the startups' 
                 codebases, architecture, and development practices.
@@ -74,7 +74,7 @@ export default function CaseStudyPage() {
                 but because the product couldn't keep up.
               </p>
               <p>
-                TrailblzrGO needed a technical partner who could spot red flags <em>before</em> 
+                TGO needed a technical partner who could spot red flags <em>before</em> 
                 investment decisions were finalized — and provide ongoing support to strengthen 
                 portfolio companies post-investment.
               </p>
@@ -182,7 +182,7 @@ export default function CaseStudyPage() {
             
             <div className="mt-8 space-y-6 text-base leading-relaxed text-muted-foreground">
               <p>
-                TrailblzrGO gained full technical visibility into their entire cohort before making 
+                TGO gained full technical visibility into their entire cohort before making 
                 investment decisions — turning technical risk from an unknown variable into a measurable, 
                 manageable factor.
               </p>
@@ -194,7 +194,7 @@ export default function CaseStudyPage() {
                 </p>
                 <p className="mt-2 text-sm text-muted-foreground">
                   By flagging unsustainable AI cost models, fragile architectures, and inefficient agency spend early, 
-                  we helped TrailblzrGO avoid investments that would have required immediate, costly rescues.
+                  we helped TGO avoid investments that would have required immediate, costly rescues.
                 </p>
               </div>
 
