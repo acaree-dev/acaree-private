@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
-import { ShieldCheck, Boxes, LifeBuoy, Check } from 'lucide-react'
+import Link from 'next/link'
+import { ShieldCheck, Boxes, LifeBuoy, Check, ArrowRight, FileSearch } from 'lucide-react'
 import { PageHero } from '@/components/page-hero'
 import { CtaBand } from '@/components/cta-band'
 import { Testimonials } from '@/components/testimonials'
@@ -159,6 +160,69 @@ export default function StartupProgramsPage() {
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{model.body}</p>
               </div>
             ))}
+          </div>
+        </Container>
+      </section>
+
+      {/* Case Study Highlight Section — Added Above Testimonials */}
+      <section className="border-t border-border/60 bg-card/30 py-20 sm:py-28">
+        <Container>
+          <div className="mx-auto max-w-4xl">
+            <div className="text-center">
+              <SectionLabel>Case Study</SectionLabel>
+              <h2 className="mt-6 text-balance font-display text-3xl font-semibold tracking-tight sm:text-4xl">
+                See our due diligence in action.
+              </h2>
+              <p className="mt-4 text-base leading-relaxed text-muted-foreground">
+                We helped TGO audit 13 startups, saved over $225,000 in potential losses, and rebuilt 7 of them from the ground up.
+              </p>
+            </div>
+
+            <Link
+              href="/case-studies/trailblzrgo"
+              className="group mt-10 block overflow-hidden rounded-2xl border border-border bg-card p-6 transition-all hover:border-primary hover:shadow-lg hover:shadow-primary/5 sm:p-8"
+            >
+              <div className="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
+                <div className="flex items-start gap-4">
+                  <span className="inline-flex size-12 shrink-0 items-center justify-center rounded-xl bg-primary/15 text-primary">
+                    <FileSearch className="size-5" />
+                  </span>
+                  <div>
+                    <div className="flex flex-wrap items-center gap-3">
+                      <h3 className="font-display text-lg font-semibold sm:text-xl">
+                        TGO Technical Audit
+                      </h3>
+                      <span className="inline-flex items-center rounded-full bg-accent/10 px-2.5 py-0.5 text-xs font-medium text-accent">
+                        $225K+ Saved
+                      </span>
+                    </div>
+                    <p className="mt-1 text-sm text-muted-foreground">
+                      Uncovered critical red flags: agency dependency, vendor lock-in, unsustainable AI costs, and compliance gaps.
+                    </p>
+                  </div>
+                </div>
+                <span className="inline-flex shrink-0 items-center gap-2 rounded-full border border-border bg-background px-5 py-2.5 text-sm font-medium transition-colors group-hover:border-primary group-hover:bg-primary group-hover:text-primary-foreground">
+                  Read the full story
+                  <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </div>
+
+              {/* Quick stats */}
+              <div className="mt-6 grid grid-cols-3 gap-4 border-t border-border pt-6">
+                {[
+                  { value: '13', label: 'Startups Audited' },
+                  { value: '7', label: 'Rebuilt' },
+                  { value: '$225K+', label: 'Investor Capital Saved' },
+                ].map((stat) => (
+                  <div key={stat.label} className="text-center">
+                    <dt className="font-display text-xl font-semibold text-accent sm:text-2xl">
+                      {stat.value}
+                    </dt>
+                    <dd className="mt-0.5 text-xs text-muted-foreground">{stat.label}</dd>
+                  </div>
+                ))}
+              </div>
+            </Link>
           </div>
         </Container>
       </section>
