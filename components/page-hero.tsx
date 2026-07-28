@@ -16,10 +16,32 @@ export function PageHero({
 }) {
   return (
     <section className="relative overflow-hidden border-b border-border/60">
+      {/* Animated grid background */}
+      <div className="animated-grid absolute inset-0 -z-10" aria-hidden="true" />
+
+      {/* Floating pulse orbs */}
+      <div
+        aria-hidden="true"
+        className="orb-pulse pointer-events-none absolute -top-32 left-1/4 size-72 rounded-full bg-primary/20 blur-3xl"
+        style={{ animationDelay: '0s' }}
+      />
+      <div
+        aria-hidden="true"
+        className="orb-pulse pointer-events-none absolute bottom-1/4 right-1/4 size-96 rounded-full bg-accent/10 blur-3xl"
+        style={{ animationDelay: '-3s' }}
+      />
+      <div
+        aria-hidden="true"
+        className="orb-pulse pointer-events-none absolute top-1/2 left-1/2 size-64 -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/10 blur-3xl"
+        style={{ animationDelay: '-6s' }}
+      />
+
+      {/* Original glow effect (kept for depth and layering) */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -top-32 left-1/2 size-[36rem] -translate-x-1/2 rounded-full bg-primary/15 blur-3xl"
       />
+
       <Container className="relative py-20 sm:py-28">
         <div className="max-w-3xl">
           <SectionLabel>{label}</SectionLabel>
