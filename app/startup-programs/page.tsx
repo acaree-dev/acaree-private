@@ -179,7 +179,7 @@ export default function StartupProgramsPage() {
             </div>
 
             <Link
-              href="/case-studies/trailblzrgo"
+              href="/case-studies/tgo"
               className="group mt-10 block overflow-hidden rounded-2xl border border-border bg-card p-6 transition-all hover:border-primary hover:shadow-lg hover:shadow-primary/5 sm:p-8"
             >
               <div className="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
