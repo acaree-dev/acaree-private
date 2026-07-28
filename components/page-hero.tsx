@@ -22,7 +22,7 @@ export function PageHero({
       {/* Floating pulse orbs */}
       <div
         aria-hidden="true"
-        className="orb-pulse pointer-events-none absolute -top-32 left-1/4 size-72 rounded-full bg-primary/20 blur-3xl"
+        className="orb-pulse pointer-events-none absolute left-1/4 top-[-8rem] size-72 rounded-full bg-primary/20 blur-3xl"
         style={{ animationDelay: '0s' }}
       />
       <div
@@ -32,14 +32,14 @@ export function PageHero({
       />
       <div
         aria-hidden="true"
-        className="orb-pulse pointer-events-none absolute top-1/2 left-1/2 size-64 -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/10 blur-3xl"
+        className="orb-pulse pointer-events-none absolute left-1/2 top-1/2 size-64 -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/10 blur-3xl"
         style={{ animationDelay: '-6s' }}
       />
 
       {/* Original glow effect (kept for depth and layering) */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-32 left-1/2 size-[36rem] -translate-x-1/2 rounded-full bg-primary/15 blur-3xl"
+        className="pointer-events-none absolute left-1/2 top-[-8rem] size-[36rem] -translate-x-1/2 rounded-full bg-primary/15 blur-3xl"
       />
 
       <Container className="relative py-20 sm:py-28">
