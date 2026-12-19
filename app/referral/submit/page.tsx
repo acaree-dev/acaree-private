@@ -3,11 +3,13 @@ import { ArrowLeft } from 'lucide-react'
 import Link from 'next/link'
 import { Container } from '@/components/section'
 import { ReferralForm } from '@/components/referral/referral-form'
+import { pageMetadata } from '@/lib/seo'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Submit a Referral — Acaree',
   description: 'Refer a founder to Acaree and earn rewards.',
-}
+  path: '/referral/submit',
+})
 
 export default function SubmitReferralPage() {
   return (
@@ -23,7 +25,7 @@ export default function SubmitReferralPage() {
           </Link>
           
           <div className="text-center mb-12">
-            <h1 className="font-display text-3xl font-semibold tracking-tight sm:text-4xl">
+            <h1 className="font-display text-4xl font-medium tracking-tight sm:text-5xl">
               Submit a referral
             </h1>
             <p className="mt-4 text-muted-foreground max-w-2xl mx-auto">

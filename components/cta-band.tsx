@@ -1,4 +1,5 @@
-import { CtaLink } from '@/components/cta-link'
+import Link from 'next/link'
+import { ArrowRight } from 'lucide-react'
 import { Container } from '@/components/section'
 
 export function CtaBand({
@@ -13,27 +14,27 @@ export function CtaBand({
   ctaHref?: string
 }) {
   return (
-    <section className="relative overflow-hidden py-20 sm:py-28">
-      <Container>
-        <div className="relative overflow-hidden rounded-3xl border border-border bg-secondary px-6 py-14 text-center sm:px-14 sm:py-20">
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -top-24 left-1/2 size-72 -translate-x-1/2 rounded-full bg-primary/40 blur-3xl"
-          />
-          <div className="relative mx-auto max-w-2xl">
-            <h2 className="text-balance font-display text-3xl font-semibold tracking-tight text-secondary-foreground sm:text-4xl">
+    <section className="mt-20 bg-[#14171c] text-[#f3efe6] sm:mt-28">
+      <Container className="py-16 sm:py-24">
+        <div className="grid gap-10 lg:grid-cols-12 lg:items-end">
+          <div className="lg:col-span-7">
+            <h2 className="font-display text-4xl font-medium leading-[1.05] tracking-[-0.02em] text-balance sm:text-5xl">
               {title}
             </h2>
             {body && (
-              <p className="mt-4 text-pretty text-base leading-relaxed text-secondary-foreground/80">
+              <p className="mt-5 max-w-xl text-pretty text-base leading-relaxed text-[#a8aab0]">
                 {body}
               </p>
             )}
-            <div className="mt-8 flex justify-center">
-              <CtaLink href={ctaHref} size="lg" variant="secondary">
-                {ctaLabel}
-              </CtaLink>
-            </div>
+          </div>
+          <div className="lg:col-span-5 lg:flex lg:justify-end">
+            <Link
+              href={ctaHref}
+              className="group inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-[#f3efe6] px-6 text-[15px] font-medium text-[#14171c] transition-colors hover:bg-accent hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#14171c]"
+            >
+              {ctaLabel}
+              <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
+            </Link>
           </div>
         </div>
       </Container>

@@ -14,8 +14,8 @@ export function Container({
 
 export function SectionLabel({ children }: { children: React.ReactNode }) {
   return (
-    <span className="inline-flex items-center gap-2 rounded-full border border-border bg-muted/40 px-3 py-1 text-xs font-medium uppercase tracking-[0.18em] text-muted-foreground">
-      <span className="size-1.5 rounded-full bg-accent" aria-hidden="true" />
+    <span className="inline-flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+      <span className="h-px w-5 bg-accent" aria-hidden="true" />
       {children}
     </span>
   )

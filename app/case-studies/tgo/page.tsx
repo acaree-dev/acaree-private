@@ -15,22 +15,42 @@ import {
   FileCheck
 } from 'lucide-react'
 import { cn } from '@/lib/utils'
+import type { Metadata } from 'next'
+import { StructuredData } from '@/components/structured-data'
+import { breadcrumbJsonLd, pageMetadata } from '@/lib/seo'
+
+export const metadata: Metadata = pageMetadata({
+  title: 'Technical Due Diligence Case Study: TGO — Acaree',
+  description:
+    'How Acaree audited 13 startups at TGO, found critical tech red flags, saved $225K+ in potential losses, and rebuilt 7 startups from the ground up.',
+  path: '/case-studies/tgo',
+})
 
 export default function CaseStudyPage() {
   return (
     <main>
+      <StructuredData
+        data={breadcrumbJsonLd([
+          { name: 'Home', path: '/' },
+          { name: 'Case Studies', path: '/case-studies' },
+          { name: 'TGO Technical Due Diligence', path: '/case-studies/tgo' },
+        ])}
+      />
       {/* Hero Section */}
       <section className="relative overflow-hidden border-b border-border">
-        <div className="absolute inset-0 -z-10 bg-gradient-to-b from-primary/5 via-background to-background" />
         <Container className="py-20 sm:py-28 lg:py-32">
           <div className="max-w-3xl">
             <SectionLabel>Case Study</SectionLabel>
-            <h1 className="mt-6 text-balance font-display text-4xl font-semibold leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">
+            <h1 className="mt-6 text-balance font-display text-5xl font-medium leading-[1.02] tracking-[-0.02em] sm:text-6xl lg:text-7xl">
               Technical Due Diligence &amp; Portfolio Strengthening for TGO
             </h1>
             <p className="mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-muted-foreground">
               How we helped an accelerator uncover critical tech red flags, save over $225,000 in 
               potential losses, and rebuild 7 early-stage startups from the ground up.
+            </p>
+            <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+              In plain words: technical due diligence is a check of a startup&apos;s code and tech team,
+              made before an investor pays.
             </p>
             
             {/* Stats Grid */}
@@ -58,7 +78,7 @@ export default function CaseStudyPage() {
         <Container>
           <div className="mx-auto max-w-3xl">
             <SectionLabel>The Challenge</SectionLabel>
-            <h2 className="mt-6 text-balance font-display text-3xl font-semibold tracking-tight sm:text-4xl">
+            <h2 className="mt-5 font-display text-4xl font-medium leading-[1.05] tracking-tight sm:text-5xl">
               Silent portfolio killers hide in the code.
             </h2>
             <div className="mt-6 space-y-4 text-base leading-relaxed text-muted-foreground">
@@ -88,7 +108,7 @@ export default function CaseStudyPage() {
         <Container>
           <div className="mx-auto max-w-3xl text-center">
             <SectionLabel>Our Approach</SectionLabel>
-            <h2 className="mt-6 text-balance font-display text-3xl font-semibold tracking-tight sm:text-4xl">
+            <h2 className="mt-5 font-display text-4xl font-medium leading-[1.05] tracking-tight sm:text-5xl">
               Deep-dive technical audits across 5 dimensions.
             </h2>
           </div>
@@ -117,7 +137,7 @@ export default function CaseStudyPage() {
         <Container>
           <div className="mx-auto max-w-3xl text-center">
             <SectionLabel>Key Red Flags Uncovered</SectionLabel>
-            <h2 className="mt-6 text-balance font-display text-3xl font-semibold tracking-tight sm:text-4xl">
+            <h2 className="mt-5 font-display text-4xl font-medium leading-[1.05] tracking-tight sm:text-5xl">
               What we found before the deals closed.
             </h2>
           </div>
@@ -172,11 +192,10 @@ export default function CaseStudyPage() {
 
       {/* The Impact */}
       <section className="relative overflow-hidden bg-card/50 py-20 sm:py-28">
-        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-primary/5 via-transparent to-transparent" />
         <Container>
           <div className="mx-auto max-w-3xl">
             <SectionLabel>Measurable Impact</SectionLabel>
-            <h2 className="mt-6 text-balance font-display text-3xl font-semibold tracking-tight sm:text-4xl">
+            <h2 className="mt-5 font-display text-4xl font-medium leading-[1.05] tracking-tight sm:text-5xl">
               From red flags to resilient portfolios.
             </h2>
             
@@ -240,7 +259,7 @@ export default function CaseStudyPage() {
       <CtaBand
         title="Ready to de-risk your portfolio?"
         body="Get full technical visibility into your cohort before you invest. Let's talk about how we can audit, strengthen, and scale your startups."
-        ctaLabel="Book a discovery call"
+        ctaLabel="Get a fixed quote"
         ctaHref="/contact"
       />
     </main>

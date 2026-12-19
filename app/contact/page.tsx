@@ -4,11 +4,25 @@ import { ContactForm } from '@/components/contact/contact-form'
 import { Faq } from '@/components/contact/faq'
 import { CtaBand } from '@/components/cta-band'
 import { Container, SectionLabel } from '@/components/section'
+import { StructuredData } from '@/components/structured-data'
+import { faqs } from '@/lib/faqs'
+import { pageMetadata } from '@/lib/seo'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Let's Build Something Great — Contact Acaree",
   description:
     'Tell us about your product, your timeline, and your budget. We\u2019ll get back to you within 24 hours.',
+  path: '/contact',
+})
+
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((faq) => ({
+    '@type': 'Question',
+    name: faq.q,
+    acceptedAnswer: { '@type': 'Answer', text: faq.a },
+  })),
 }
 
 const altContacts = [
@@ -20,18 +34,15 @@ const altContacts = [
 export default function ContactPage() {
   return (
     <main>
-      <section className="relative overflow-hidden border-b border-border/60">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -top-32 left-1/2 size-[36rem] -translate-x-1/2 rounded-full bg-primary/15 blur-3xl"
-        />
-        <Container className="relative py-20 sm:py-24">
-          <div className="max-w-3xl">
-            <SectionLabel>Contact us</SectionLabel>
-            <h1 className="mt-6 text-balance font-display text-4xl font-semibold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
+      <StructuredData data={faqJsonLd} />
+      <section className="border-b border-border">
+        <Container className="py-16 sm:py-24">
+          <SectionLabel>Contact us</SectionLabel>
+          <div className="mt-7 grid gap-8 lg:grid-cols-12 lg:items-end lg:gap-10">
+            <h1 className="font-display text-5xl font-medium leading-[1.02] tracking-[-0.02em] sm:text-6xl lg:col-span-7 lg:text-7xl">
               Ready to stop overpaying and start building?
             </h1>
-            <p className="mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-muted-foreground">
+            <p className="max-w-md text-pretty text-lg leading-relaxed text-muted-foreground lg:col-span-5">
               Tell us about your product, your timeline, and your budget. We&apos;ll get back to you
               within 24 hours.
             </p>
@@ -46,15 +57,51 @@ export default function ContactPage() {
 
             <div className="flex flex-col gap-4">
               <div className="rounded-2xl border border-border bg-card p-6">
+                <h2 className="font-display text-lg font-semibold">What happens next</h2>
+                <ol className="mt-5 space-y-4">
+                  {[
+                    {
+                      step: '01',
+                      title: 'We reply within 24 hours',
+                      body: 'A real person reads your message, not a bot.',
+                    },
+                    {
+                      step: '02',
+                      title: 'A 30-minute call',
+                      body: 'We learn about your product, your goals, and your budget.',
+                    },
+                    {
+                      step: '03',
+                      title: 'A fixed quote in 3 days',
+                      body: 'One price, a timeline, and a list of what is included.',
+                    },
+                  ].map((item) => (
+                    <li key={item.step} className="flex items-start gap-3">
+                      <span className="font-display text-sm font-semibold text-accent">
+                        {item.step}
+                      </span>
+                      <span>
+                        <span className="block text-sm font-medium text-foreground">
+                          {item.title}
+                        </span>
+                        <span className="mt-0.5 block text-sm leading-relaxed text-muted-foreground">
+                          {item.body}
+                        </span>
+                      </span>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+              <div className="rounded-2xl border border-border bg-card p-6">
                 <h2 className="font-display text-lg font-semibold">Prefer another way?</h2>
                 <ul className="mt-5 space-y-4">
                   {altContacts.map((c) => (
                     <li key={c.label}>
                       <a
                         href={c.href}
-                        className="flex items-center gap-4 rounded-xl border border-border bg-background px-4 py-3 transition-colors hover:border-primary"
+                        className="flex items-center gap-4 rounded-xl border border-border bg-background px-4 py-3 transition-colors hover:border-foreground/50"
                       >
-                        <span className="inline-flex size-10 items-center justify-center rounded-lg bg-primary/15 text-primary">
+                        <span className="inline-flex size-10 items-center justify-center rounded-lg border border-border bg-card text-foreground">
                           <c.icon className="size-5" />
                         </span>
                         <span>
@@ -70,7 +117,7 @@ export default function ContactPage() {
                   ))}
                 </ul>
               </div>
-              <div className="rounded-2xl border border-border bg-secondary/30 p-6">
+              <div className="rounded-2xl border border-border bg-card p-6">
                 <p className="text-sm leading-relaxed text-muted-foreground">
                   No pressure. No sales pitch. Just a conversation about your product and how we can
                   help.
@@ -98,7 +145,7 @@ export default function ContactPage() {
       <CtaBand
         title="Let's talk."
         body="No pressure. No sales pitch. Just a conversation about your product and how we can help."
-        ctaLabel="Book a discovery call"
+        ctaLabel="Get a fixed quote"
       />
     </main>
   )

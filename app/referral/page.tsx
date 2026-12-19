@@ -4,12 +4,14 @@ import { Share2, FileSignature, BadgeDollarSign, ArrowRight } from 'lucide-react
 import { PageHero } from '@/components/page-hero'
 import { CtaBand } from '@/components/cta-band'
 import { Container, SectionLabel } from '@/components/section'
+import { pageMetadata } from '@/lib/seo'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Refer a Founder — Acaree Referral Program',
   description:
     'Know a founder who needs a tech partner? Refer them to Acaree. If they become a client, you get rewarded. Simple, transparent, and generous.',
-}
+  path: '/referral',
+})
 
 const steps = [
   {
@@ -64,22 +66,20 @@ export default function ReferralPage() {
         <Container>
           <div className="max-w-2xl">
             <SectionLabel>How it works</SectionLabel>
-            <h2 className="mt-6 text-balance font-display text-3xl font-semibold tracking-tight sm:text-4xl">
+            <h2 className="mt-5 font-display text-4xl font-medium leading-[1.05] tracking-tight sm:text-5xl">
               Three steps. Real rewards.
             </h2>
           </div>
           <div className="mt-12 grid gap-6 md:grid-cols-3">
             {steps.map((step, i) => (
-              <div key={step.title} className="rounded-2xl border border-border bg-card p-7">
+              <div key={step.title} className="border-t-2 border-foreground pt-5">
                 <div className="flex items-center justify-between">
-                  <span className="inline-flex size-11 items-center justify-center rounded-xl bg-primary/15 text-primary">
-                    <step.icon className="size-5" />
-                  </span>
-                  <span className="font-display text-3xl font-semibold text-muted-foreground/40">
+                  <step.icon className="size-5 text-accent" strokeWidth={1.75} />
+                  <span className="font-display text-sm font-medium text-muted-foreground">
                     {String(i + 1).padStart(2, '0')}
                   </span>
                 </div>
-                <h3 className="mt-5 font-display text-lg font-semibold">{step.title}</h3>
+                <h3 className="mt-4 font-display text-2xl font-medium tracking-tight">{step.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{step.body}</p>
               </div>
             ))}
@@ -92,16 +92,13 @@ export default function ReferralPage() {
           <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
             <div>
               <SectionLabel>What you get</SectionLabel>
-              <h2 className="mt-6 text-balance font-display text-3xl font-semibold tracking-tight sm:text-4xl">
+              <h2 className="mt-5 font-display text-4xl font-medium leading-[1.05] tracking-tight sm:text-5xl">
                 Generous, fast, and uncapped.
               </h2>
               <div className="mt-8 space-y-4">
                 {rewards.map((reward) => (
-                  <div
-                    key={reward.title}
-                    className="rounded-xl border border-border bg-background px-5 py-4"
-                  >
-                    <p className="font-semibold text-accent">{reward.title}</p>
+                  <div key={reward.title} className="border-t border-border pt-4">
+                    <p className="font-medium text-foreground">{reward.title}</p>
                     <p className="mt-1 text-sm text-muted-foreground">{reward.body}</p>
                   </div>
                 ))}
@@ -109,18 +106,18 @@ export default function ReferralPage() {
             </div>
             <div>
               <SectionLabel>Who can refer</SectionLabel>
-              <h2 className="mt-6 text-balance font-display text-3xl font-semibold tracking-tight sm:text-4xl">
+              <h2 className="mt-5 font-display text-4xl font-medium leading-[1.05] tracking-tight sm:text-5xl">
                 If you know a founder, you can refer.
               </h2>
               <ul className="mt-8 space-y-3">
                 {whoCanRefer.map((who) => (
                   <li
                     key={who}
-                    className="flex items-start gap-3 rounded-xl border border-border bg-background px-5 py-4 text-sm"
+                    className="flex items-start gap-3 border-t border-border py-3.5 text-[15px]"
                   >
                     <span
                       aria-hidden="true"
-                      className="mt-1.5 size-1.5 shrink-0 rounded-full bg-primary"
+                      className="mt-2 size-1.5 shrink-0 rounded-full bg-accent"
                     />
                     {who}
                   </li>
@@ -146,18 +143,18 @@ export default function ReferralPage() {
               <div className="mt-8">
                 <Link
                   href="/referral/submit"
-                  className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-colors hover:bg-secondary"
+                  className="inline-flex h-11 items-center gap-2 rounded-lg bg-foreground px-5 text-sm font-medium text-background transition-colors hover:bg-accent"
                 >
                   Submit a referral
                   <ArrowRight className="size-4" />
                 </Link>
               </div>
             </div>
-            <div className="rounded-2xl border border-border bg-secondary/30 p-7">
+            <div className="rounded-2xl border border-border bg-card p-7">
               <SectionLabel>Fine print (simple &amp; fair)</SectionLabel>
-              <ul className="mt-6 space-y-3">
+              <ul className="mt-6 divide-y divide-border border-t border-border">
                 {finePrint.map((item) => (
-                  <li key={item} className="flex items-start gap-3 text-sm text-muted-foreground">
+                  <li key={item} className="flex items-start gap-3 py-3.5 text-sm text-muted-foreground">
                     <span
                       aria-hidden="true"
                       className="mt-1.5 size-1.5 shrink-0 rounded-full bg-accent"

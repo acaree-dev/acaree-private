@@ -78,7 +78,7 @@ export function ReferralForm() {
   if (submitted) {
     return (
       <div className="flex flex-col items-center justify-center rounded-2xl border border-border bg-card p-10 text-center">
-        <CheckCircle2 className="size-12 text-primary" />
+        <CheckCircle2 className="size-10 text-accent" />
         <h3 className="mt-4 font-display text-xl font-semibold">Referral submitted!</h3>
         <p className="mt-2 max-w-sm text-sm text-muted-foreground">
           Thanks for referring a founder! We&apos;ll review the referral and reach out to them. 
@@ -87,7 +87,7 @@ export function ReferralForm() {
         <button
           type="button"
           onClick={() => setSubmitted(false)}
-          className="mt-6 text-sm font-medium text-primary hover:underline"
+          className="mt-6 text-sm font-medium text-foreground underline underline-offset-4 hover:text-accent"
         >
           Submit another referral
         </button>
@@ -284,7 +284,7 @@ export function ReferralForm() {
       <button
         type="submit"
         disabled={isLoading}
-        className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-colors hover:bg-secondary disabled:opacity-60 sm:w-auto"
+        className="mt-6 inline-flex h-11 w-full items-center justify-center rounded-lg bg-foreground px-6 text-sm font-medium text-background transition-colors hover:bg-accent disabled:opacity-60 sm:w-auto"
       >
         {isLoading ? 'Submitting...' : 'Submit referral'}
       </button>

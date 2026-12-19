@@ -8,7 +8,7 @@ const stages = ['Idea', 'MVP', 'Launched', 'Scaling']
 const needs = ['MVP', 'Fractional CTO', 'Scaling', 'Hiring', 'Other']
 
 const fieldClass =
-  'w-full rounded-lg border border-input bg-background px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/40'
+  'w-full rounded-lg border border-input bg-background px-3.5 py-2.5 text-sm text-foreground placeholder:text-muted-foreground/70 focus:border-foreground focus:outline-none focus:ring-2 focus:ring-accent/30'
 
 export function ContactForm() {
   const [submitted, setSubmitted] = useState(false)
@@ -55,7 +55,7 @@ export function ContactForm() {
   if (submitted) {
     return (
       <div className="flex flex-col items-center justify-center rounded-2xl border border-border bg-card p-10 text-center">
-        <CheckCircle2 className="size-12 text-primary" />
+        <CheckCircle2 className="size-10 text-accent" />
         <h3 className="mt-4 font-display text-xl font-semibold">Message sent</h3>
         <p className="mt-2 max-w-sm text-sm text-muted-foreground">
           Thanks for reaching out. We&apos;ll get back to you within 24 hours to talk about your
@@ -64,7 +64,7 @@ export function ContactForm() {
         <button
           type="button"
           onClick={() => setSubmitted(false)}
-          className="mt-6 text-sm font-medium text-primary hover:underline"
+          className="mt-6 text-sm font-medium text-foreground underline underline-offset-4 hover:text-accent"
         >
           Send another message
         </button>
@@ -162,7 +162,7 @@ export function ContactForm() {
       <button
         type="submit"
         disabled={isLoading}
-        className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-colors hover:bg-secondary disabled:opacity-60 sm:w-auto"
+        className="mt-6 inline-flex h-11 w-full items-center justify-center rounded-lg bg-foreground px-6 text-sm font-medium text-background transition-colors hover:bg-accent disabled:opacity-60 sm:w-auto"
       >
         {isLoading ? 'Sending...' : 'Send message'}
       </button>

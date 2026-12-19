@@ -9,6 +9,7 @@ type CtaLinkProps = {
   size?: 'md' | 'lg'
   showArrow?: boolean
   className?: string
+  onClick?: () => void
 }
 
 export function CtaLink({
@@ -18,25 +19,25 @@ export function CtaLink({
   size = 'md',
   showArrow = true,
   className,
+  onClick,
 }: CtaLinkProps) {
   const base =
-    'group inline-flex items-center justify-center gap-2 rounded-full font-medium transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background'
+    'group inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background'
 
   const variants = {
-    primary:
-      'bg-primary text-primary-foreground hover:bg-secondary shadow-[0_0_0_1px_rgba(255,255,255,0.06)]',
+    primary: 'bg-foreground text-background hover:bg-accent',
     secondary:
-      'border border-border bg-card text-foreground hover:border-primary hover:bg-muted',
-    ghost: 'text-foreground hover:text-primary',
+      'border border-foreground/20 bg-transparent text-foreground hover:border-foreground/60 hover:bg-foreground/5',
+    ghost: 'text-foreground hover:text-accent',
   }
 
   const sizes = {
-    md: 'px-5 py-2.5 text-sm',
-    lg: 'px-7 py-3.5 text-base',
+    md: 'h-10 px-4 text-sm',
+    lg: 'h-12 px-6 text-[15px]',
   }
 
   return (
-    <Link href={href} className={cn(base, variants[variant], sizes[size], className)}>
+    <Link href={href} onClick={onClick} className={cn(base, variants[variant], sizes[size], className)}>
       {children}
       {showArrow && (
         <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />

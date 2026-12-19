@@ -19,7 +19,7 @@ export function Logo({ className, showText = true }: LogoProps) {
         />
       </div>
       {showText && (
-        <span className="font-display text-xl font-semibold tracking-tight text-foreground">
+        <span className="font-display text-2xl font-semibold tracking-tight text-current">
           Acaree
         </span>
       )}

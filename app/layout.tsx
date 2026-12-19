@@ -1,9 +1,11 @@
 import { Analytics } from '@vercel/analytics/next'
 import { SpeedInsights } from '@vercel/speed-insights/next'
 import type { Metadata, Viewport } from 'next'
-import { Inter, Space_Grotesk } from 'next/font/google'
+import { Inter, Newsreader } from 'next/font/google'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
+import { StructuredData } from '@/components/structured-data'
+import { defaultDescription, ogImage, siteName, siteUrl } from '@/lib/seo'
 import './globals.css'
 
 const inter = Inter({
@@ -12,17 +14,36 @@ const inter = Inter({
   display: 'swap',
 })
 
-const spaceGrotesk = Space_Grotesk({
+const newsreader = Newsreader({
   subsets: ['latin'],
-  variable: '--font-space-grotesk',
+  variable: '--font-newsreader',
+  weight: ['400', '500', '600'],
+  style: ['normal', 'italic'],
   display: 'swap',
 })
 
+const homeTitle = 'Acaree — Your technical co-founder from day one'
+
 export const metadata: Metadata = {
-  title: 'Acaree — Your technical co-founder from day one',
-  description:
-    'Acaree is an embedded tech partner for early-stage startups. We build, launch, and scale your product — as your fractional CTO and full-stack engineering team.',
-  generator: 'v0.app',
+  metadataBase: new URL(siteUrl),
+  title: homeTitle,
+  description: defaultDescription,
+  applicationName: siteName,
+  openGraph: {
+    type: 'website',
+    siteName,
+    locale: 'en_US',
+    url: '/',
+    title: homeTitle,
+    description: defaultDescription,
+    images: [ogImage],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: homeTitle,
+    description: defaultDescription,
+    images: [ogImage.url],
+  },
   icons: {
     icon: [
       { url: '/Acaree-Transparent.png', sizes: 'any', type: 'image/png' },
@@ -34,8 +55,8 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  colorScheme: 'dark',
-  themeColor: '#00060f',
+  colorScheme: 'light',
+  themeColor: '#f5f2eb',
 }
 
 export default function RootLayout({
@@ -44,8 +65,33 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${spaceGrotesk.variable} bg-background`}>
+    <html lang="en" className={`${inter.variable} ${newsreader.variable} bg-background`}>
       <body className="font-sans antialiased">
+        <StructuredData
+          data={{
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'Organization',
+                '@id': `${siteUrl}/#organization`,
+                name: siteName,
+                url: siteUrl,
+                logo: `${siteUrl}/Acaree-Transparent.png`,
+                description: defaultDescription,
+                email: 'ak@acaree.co',
+                sameAs: ['https://linkedin.com/company/acaree'],
+              },
+              {
+                '@type': 'WebSite',
+                '@id': `${siteUrl}/#website`,
+                name: siteName,
+                url: siteUrl,
+                inLanguage: 'en',
+                publisher: { '@id': `${siteUrl}/#organization` },
+              },
+            ],
+          }}
+        />
         <SiteHeader />
         {children}
         <SiteFooter />
