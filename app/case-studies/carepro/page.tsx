@@ -46,7 +46,7 @@ export default function CareproCaseStudy() {
             <dl className="mt-10 grid grid-cols-2 gap-6 sm:grid-cols-4">
               {[
                 { value: '60 days', label: 'MVP V1 launched' },
-                { value: '32K+', label: 'Users served' },
+                { value: '32K+', label: 'Patients served' },
                 { value: '0', label: 'Downtime during upgrades' },
                 { value: '1', label: 'Dedicated embedded team' },
               ].map((stat) => (
@@ -174,7 +174,7 @@ export default function CareproCaseStudy() {
               <div className="rounded-xl border border-border bg-card p-6">
                 <p className="flex items-center gap-3 font-display text-xl font-semibold text-accent">
                   <Users className="size-6" />
-                  <span>32,000+ users served across the platform's lifetime</span>
+                  <span>32,000+ patients served across the platform's lifetime</span>
                 </p>
                 <p className="mt-2 text-sm text-muted-foreground">
                   Patients and doctors adopted the product because it was simple, fast, and

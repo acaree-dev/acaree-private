@@ -14,7 +14,7 @@ const studies = [
   {
     slug: 'carepro',
     tag: 'HealthTech',
-    stat: '32K+ users',
+    stat: '32K+ patients',
     title: 'Carepro — Telehealth MVP in 60 days',
     summary:
       'A clinician founder with no engineering team. We built the platform, launched V1 in 60 days, and kept improving it without downtime.',

@@ -20,7 +20,7 @@ const columns = [
     links: [
       { label: 'Referral Program', href: '/referral' },
       { label: 'Contact', href: '/contact' },
-      { label: 'Book a call', href: '/contact' },
+      { label: 'Book a call', href: 'https://cal.com/acaree' },
     ],
   },
 ]

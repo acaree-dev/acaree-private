@@ -5,7 +5,14 @@ import { CheckCircle2 } from 'lucide-react'
 import { createClient } from '@/lib/supabase/client'   // adjust path as needed
 
 const stages = ['Idea', 'MVP', 'Launched', 'Scaling']
-const needs = ['MVP', 'Fractional CTO', 'Scaling', 'Hiring', 'Other']
+const needs = [
+  'MVP Development',
+  'Fractional CTO',
+  'Scaling & Product Evolution',
+  'Technical Audit',
+  'Tech Team Hiring & Transition',
+  'Other',
+]
 
 const fieldClass =
   'w-full rounded-lg border border-input bg-background px-3.5 py-2.5 text-sm text-foreground placeholder:text-muted-foreground/70 focus:border-foreground focus:outline-none focus:ring-2 focus:ring-accent/30'

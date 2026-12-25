@@ -28,12 +28,12 @@ const featured = [
     ],
     metrics: [
       { value: '60 days', label: 'MVP V1 launched' },
-      { value: '32K+', label: 'Users served' },
+      { value: '32K+', label: 'Patients served' },
       { value: '0', label: 'Downtime during upgrades' },
     ],
     quote:
       'Acaree was the technical co-founder we could not find anywhere else. They built fast, thought long-term, and got us an even better product than we anticipated.',
-    founder: 'Dr. Elena Vargas, Founder, Carepro',
+    founder: 'Dr M. Ferdinands, Co-founder, Carepro',
     caseStudy: 'carepro',
   },
   {
@@ -55,7 +55,7 @@ const featured = [
     ],
     quote:
       'Acaree understood compliance and velocity — a rare combination. They made the hard calls early so we never had to rebuild.',
-    founder: 'Priya Menon, Co-founder, PracticeFlow',
+    founder: 'Dr M. Ferdinands, Co-founder, PracticeFlow',
     caseStudy: 'practiceflow',
   },
 ]
@@ -139,7 +139,7 @@ const stats = [
   { value: '10+', label: 'Startups launched', source: 'Our client portfolio' },
   { value: '50+', label: 'Startups assessed', source: 'Includes 13 in the TGO cohort' },
   { value: '$5M+', label: 'Raised by our clients', source: 'Reported by clients after launch' },
-  { value: '98%', label: 'Client retention', source: '12 of 13 clients in the last 3 years' },
+  { value: '92%', label: 'Client retention', source: '12 of 13 clients in the last 3 years' },
 ]
 
 const industries = ['HealthTech', 'B2B SaaS', 'PropTech', 'SportsTech', 'EdTech']

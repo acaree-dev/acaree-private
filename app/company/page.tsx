@@ -147,7 +147,7 @@ export default function CompanyPage() {
               <div className="mt-6 space-y-4 leading-relaxed text-muted-foreground">
                 <p>
                   Acaree is a small team of senior engineers and technical leads. We have built
-                  products in health, property, sports, education, and B2B software. We have also
+                  products in health, sports, education, and B2B software. We have also
                   reviewed the tech of more than 50 startups — which taught us exactly what breaks
                   and why.
                 </p>

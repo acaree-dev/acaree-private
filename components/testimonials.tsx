@@ -9,15 +9,15 @@ type Testimonial = {
 const defaultItems: Testimonial[] = [
   {
     quote:
-      'Acaree became our engineering team overnight. We shipped an MVP in six weeks and closed our pre-seed on the back of it.',
-    name: 'Daniel Osei',
-    role: 'Founder & CEO, Carepro (HealthTech)',
+      'Acaree became our engineering team overnight. We launched our MVP in 60 days.',
+    name: 'Dr M. Ferdinands',
+    role: 'Co-founder, Carepro (HealthTech)',
   },
   {
     quote:
       'They think like founders, not contractors. Weekly releases, honest trade-offs, and code we could actually build on.',
-    name: 'Priya Menon',
-    role: 'Co-founder & CTO, PracticeFlow (HealthTech)',
+    name: 'Dr M. Ferdinands',
+    role: 'Co-founder, PracticeFlow (HealthTech)',
   },
   {
     quote:

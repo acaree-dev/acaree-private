@@ -10,12 +10,12 @@ const pillars = [
   {
     icon: Gauge,
     title: 'We ship at startup speed',
-    body: 'Weekly releases, not quarterly milestones. We move at the pace your investors and users expect — because we’ve been there.',
+    body: 'A working demo every week, not quarterly milestones. We move at the pace your investors and users expect — because we’ve been there.',
   },
   {
     icon: Handshake,
     title: 'We align our incentives with yours',
-    body: 'Equity. Hybrid. Rev-share. We structure partnerships that make your success our success. No burn-and-churn. No “we’ll check with the team.”',
+    body: 'Equity or hybrid. We can take part of the payment in shares, or mix cash and shares — only if both sides agree. We structure partnerships that make your success our success. No burn-and-churn. No “we’ll check with the team.”',
   },
 ]
 

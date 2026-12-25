@@ -19,9 +19,9 @@ const referralSources = [
 const serviceInterests = [
   'MVP Development',
   'Fractional CTO',
-  'Scaling Support',
+  'Scaling & Product Evolution',
   'Technical Audit',
-  'Team Building',
+  'Tech Team Hiring & Transition',
   'Other'
 ]
 

@@ -19,7 +19,7 @@ const stats = [
     source: 'Reported by clients after launch',
   },
   {
-    value: '98%',
+    value: '92%',
     label: 'Client retention',
     source: '12 of 13 clients in the last 3 years',
   },
@@ -36,7 +36,7 @@ export function Proof() {
               Real products. In real industries.
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              Many client names are under NDA. On a call, we show you the work behind them.
+              Some client names are under NDA. On a call, we show you the work behind them.
             </p>
           </div>
           <ul className="flex flex-wrap gap-x-5 gap-y-2">

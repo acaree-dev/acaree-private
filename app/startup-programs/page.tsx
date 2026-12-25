@@ -35,7 +35,7 @@ const offerings = [
 const reasons = [
   'We de-risk your investments — no more backing startups with brittle tech',
   'We increase cohort success rates — founders with solid tech launch faster and scale further',
-  'We\u2019re founder-friendly — our models (equity, hybrid, rev-share) align with early-stage realities',
+  'We\u2019re founder-friendly — our models (fixed price, monthly retainer, equity or hybrid) align with early-stage realities',
   'We\u2019re available when you need us — priority support for your portfolio, no questions asked',
 ]
 

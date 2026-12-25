@@ -4,9 +4,9 @@ const post: Post = {
   slug: 'how-long-does-it-take-to-build-an-mvp',
   title: 'How long does it take to build an MVP?',
   description:
-    'What an MVP timeline depends on, what slows a build down, and how to scope your first version so you can launch in weeks, not months.',
+    'What an MVP timeline depends on, what slows a build down, and how to scope your first version for a faster launch.',
   category: 'From idea to launch',
-  publishedAt: '2027-02-03',
+  publishedAt: '2026-12-23',
   intro: [
     {
       type: 'paragraph',

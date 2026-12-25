@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Rocket, Compass, TrendingUp, Users } from 'lucide-react'
+import { Rocket, Compass, TrendingUp, Users, FileSearch } from 'lucide-react'
 import { PageHero } from '@/components/page-hero'
 import { CtaBand } from '@/components/cta-band'
 import { CtaLink } from '@/components/cta-link'
@@ -10,7 +10,7 @@ import { pageMetadata, siteUrl } from '@/lib/seo'
 export const metadata: Metadata = pageMetadata({
   title: 'What We Build — Acaree Services',
   description:
-    'Full-stack technical partnership from zero to scale: MVP development, fractional CTO, scaling & product evolution, and tech team hiring.',
+    'Full-stack technical partnership from zero to scale: MVP development, fractional CTO, scaling & product evolution, technical audits, and tech team hiring.',
   path: '/services',
 })
 
@@ -23,7 +23,7 @@ const services = [
     body: 'You have a vision. We have the engineering team to bring it to life. We build lean, production-ready MVPs that let you validate your market, attract early users, and secure funding — without wasting time or money on features you don\u2019t need.',
     plain: 'MVP means the first working version of your product. We build it so real users can use it from day one, and so it can grow without a rebuild.',
     points: [
-      'A shippable, scalable MVP in weeks, not months',
+      'A shippable, scalable MVP in 6–12 weeks',
       'Clean, maintainable code',
       'Full-stack development (web, mobile, API, backend)',
       'Strategic input on what to build (and what to skip)',
@@ -50,7 +50,7 @@ const services = [
     title: 'Scaling & Product Evolution',
     headline: 'Your product is live. Now what?',
     body: 'Launch is just the beginning. We help you scale your architecture, optimise performance, add features, and prepare for growth — without breaking what\u2019s already working.',
-    plain: 'Technical due diligence is a check of the code and the tech team, usually before an investor pays. We make sure you pass it.',
+    plain: 'Scaling means growing the product without breaking it. Performance means how fast the product loads and responds.',
     points: [
       'Architecture audits and optimisation',
       'Feature development and iteration',
@@ -59,8 +59,23 @@ const services = [
     ],
   },
   {
-    icon: Users,
+    icon: FileSearch,
     tag: 'Service 04',
+    title: 'Technical Audit',
+    headline: 'Find the problems before they cost you.',
+    body: 'For founders, investors, and programs who need a clear, honest answer about a product’s tech. We check the code, architecture, and security, then give you a report you can act on — with a price to fix each issue.',
+    plain: 'A technical audit is a check of the code, the setup, and the security. You get a plain-language report, a list of risks in order of urgency, and a clear price to fix each issue.',
+    points: [
+      'Check the code, architecture, and security',
+      'A plain-language report you can act on',
+      'A list of risks, ordered by urgency',
+      'A clear price to fix each issue',
+      'A 60-minute call to go through the report',
+    ],
+  },
+  {
+    icon: Users,
+    tag: 'Service 05',
     title: 'Tech Team Hiring & Transition',
     headline: 'Build your own team — with our help.',
     body: 'When the time is right to bring engineering in-house, we don\u2019t disappear. We help you define roles, screen candidates, and onboard your new team — then hand over the reins seamlessly.',
@@ -76,7 +91,7 @@ const services = [
 
 const process = [
   { step: '01', title: 'Discovery', body: 'We learn your product, your market, and your goals.' },
-  { step: '02', title: 'Build', body: 'We design, develop, and deploy — with weekly updates.' },
+  { step: '02', title: 'Build', body: 'We design, develop, and deploy — with a working demo every week.' },
   {
     step: '03',
     title: 'Launch',

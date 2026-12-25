@@ -5,7 +5,7 @@ export const faqs = [
   },
   {
     q: 'How much does it cost?',
-    a: 'It depends on your scope. Our builds start at $3,000 for a scalable MVP, and we offer fixed-price, monthly retainer, equity, and hybrid models. You can also split the price over up to 12 months (terms and conditions apply). We agree one fixed quote before we start — if we missed something, that is on us. See our Pricing page for starting ranges.',
+    a: 'It depends on your scope. Our builds start at $3,000 for a scalable MVP, and we offer fixed-price, monthly retainer, equity, and hybrid models. You can also split the price over up to 12 months (terms and conditions apply). We agree one fixed quote before we start — if we missed something, that is on us. See our Pricing page for starting prices.',
   },
   {
     q: 'Do you only work with non-technical founders?',

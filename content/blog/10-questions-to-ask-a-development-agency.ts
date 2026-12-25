@@ -6,7 +6,7 @@ const post: Post = {
   description:
     'The 10 questions to ask a software development agency before you sign, about price, ownership, how they work, and proof.',
   category: 'Choosing a tech partner',
-  publishedAt: '2027-01-06',
+  publishedAt: '2026-12-21',
   intro: [
     {
       type: 'paragraph',
@@ -60,7 +60,7 @@ const post: Post = {
         },
         {
           type: 'paragraph',
-          text: 'Also ask how you can pay. Some teams offer fixed price, a monthly retainer, or part cash and part shares. At Acaree, builds start at $3,000, and you can split the price into monthly payments over up to 12 months (terms and conditions apply). You can see where each service starts on our [pricing page](/pricing).',
+          text: 'Also ask how you can pay. Some teams offer fixed price, a monthly retainer, or part cash and part shares. At Acaree, builds start at $3,000, and you can split the price into monthly payments over up to 12 months (terms and conditions apply). You can see where our core services start on our [pricing page](/pricing).',
         },
       ],
     },

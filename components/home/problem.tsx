@@ -15,28 +15,18 @@ export function Problem() {
           <div>
             <SectionLabel>The problem</SectionLabel>
             <h2 className="mt-5 font-display text-4xl font-medium leading-[1.05] tracking-tight sm:text-5xl">
-              Most startups fail. But not because the idea was wrong.
+              Many startups fail. But the idea is often not the reason.
             </h2>
             <p className="mt-6 text-pretty leading-relaxed text-muted-foreground">
-              The stats are brutal — 9 out of 10 startups don&apos;t make it. And often, the
-              culprit isn&apos;t the market, the product, or the pitch. It&apos;s the tech.
+              Often the problem is not the market, the product, or the pitch. It is the tech.
             </p>
             <p className="mt-4 text-pretty leading-relaxed text-muted-foreground">
-              Founders waste months and millions on the wrong technical partners. We&apos;re here
-              to change that.
+              Founders lose months on the wrong technical partners — then pay again when the
+              product has to be rebuilt. We&apos;re here to change that.
             </p>
           </div>
 
-          <div className="flex flex-col justify-center gap-8">
-            <div className="flex items-end gap-5 border-b border-border pb-7">
-              <p className="font-display text-6xl font-medium leading-none text-accent sm:text-7xl">
-                90%
-              </p>
-              <p className="max-w-xs pb-1 text-sm leading-relaxed text-muted-foreground">
-                of startups fail — and the wrong technical foundation is one of the quietest
-                killers.
-              </p>
-            </div>
+          <div className="flex flex-col justify-center">
             <ul className="divide-y divide-border">
               {pains.map((pain) => (
                 <li key={pain} className="flex items-start gap-3 py-3.5 text-[15px] text-foreground">

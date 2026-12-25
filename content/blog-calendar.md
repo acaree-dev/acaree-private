@@ -9,17 +9,17 @@ Publish on the dates below (both are Wednesdays). Move a date if needed, but kee
 |---|---|---|---|---|
 | 1 | Dec 19, 2026 | How much does an MVP cost? | `/blog/how-much-does-an-mvp-cost` | Cost and quotes |
 | 2 | Dec 19, 2026 | What technical due diligence checks | `/blog/what-technical-due-diligence-checks` | Investor readiness |
-| 3 | Jan 6, 2027 | 10 questions to ask a development agency | `/blog/10-questions-to-ask-a-development-agency` | Choosing a tech partner |
-| 4 | Jan 20, 2027 | How to check the tech of your portfolio | `/blog/how-to-check-the-tech-of-your-portfolio` | For startup programs |
-| 5 | Feb 3, 2027 | How long does it take to build an MVP? | `/blog/how-long-does-it-take-to-build-an-mvp` | From idea to launch |
+| 3 | Dec 21, 2026 | 10 questions to ask a development agency | `/blog/10-questions-to-ask-a-development-agency` | Choosing a tech partner |
+| 4 | Dec 22, 2026 | How to check the tech of your portfolio | `/blog/how-to-check-the-tech-of-your-portfolio` | For startup programs |
+| 5 | Dec 23, 2026 | How long does it take to build an MVP? | `/blog/how-long-does-it-take-to-build-an-mvp` | From idea to launch |
 
 ## Next six posts
 
 | # | Publish date | Title | Target reader | Main keyword | Status |
 |---|---|---|---|---|---|
-| 3 | Jan 6, 2027 | 10 questions to ask a development agency | Founder about to hire | questions to ask a software development agency | Done |
-| 4 | Jan 20, 2027 | How to check the tech of your portfolio | Startup program / investor | technical due diligence checklist | Done |
-| 5 | Feb 3, 2027 | How long does it take to build an MVP? | Founder with an idea | how long does it take to build an MVP | Done |
+| 3 | Dec 21, 2026 | 10 questions to ask a development agency | Founder about to hire | questions to ask a software development agency | Done |
+| 4 | Dec 22, 2026 | How to check the tech of your portfolio | Startup program / investor | technical due diligence checklist | Done |
+| 5 | Dec 23, 2026 | How long does it take to build an MVP? | Founder with an idea | how long does it take to build an MVP | Done |
 | 6 | Feb 17, 2027 | Who owns your code? | Founder working with a team | who owns the code | Next |
 | 7 | Mar 3, 2027 | How to take over from an agency | Founder stuck with an agency | take over code from agency | Planned |
 | 8 | Mar 17, 2027 | What does a fractional CTO do? | Founder who needs tech leadership | fractional CTO for startups | Planned |
@@ -28,7 +28,7 @@ Publish on the dates below (both are Wednesdays). Move a date if needed, but kee
 
 ## Post 3 — 10 questions to ask a development agency
 
-- **Publish date:** Jan 6, 2027
+- **Publish date:** Dec 21, 2026
 - **Slug:** `10-questions-to-ask-a-development-agency`
 - **Category:** Choosing a tech partner
 - **Reader:** A non-technical founder about to hire an agency or dev team.
@@ -61,7 +61,7 @@ Publish on the dates below (both are Wednesdays). Move a date if needed, but kee
 
 ## Post 4 — How to check the tech of your portfolio
 
-- **Publish date:** Jan 20, 2027
+- **Publish date:** Dec 22, 2026
 - **Slug:** `how-to-check-the-tech-of-your-portfolio`
 - **Category:** For startup programs
 - **Reader:** Program director, accelerator, or investor reviewing a group of startups.
@@ -93,7 +93,7 @@ Publish on the dates below (both are Wednesdays). Move a date if needed, but kee
 
 ## Post 5 — How long does it take to build an MVP?
 
-- **Publish date:** Feb 3, 2027
+- **Publish date:** Dec 23, 2026
 - **Slug:** `how-long-does-it-take-to-build-an-mvp`
 - **Category:** From idea to launch
 - **Reader:** Founder with an idea who wants to know timing and scope.
@@ -109,7 +109,7 @@ Publish on the dates below (both are Wednesdays). Move a date if needed, but kee
   - `/blog/how-much-does-an-mvp-cost` (scope and cost link)
   - `/services` (MVP development)
   - `/pricing` (starting price and 6–12 weeks)
-  - `/case-studies/carepro` (V1 in 60 days, 32K+ users)
+  - `/case-studies/carepro` (V1 in 60 days, 32K+ patients)
   - `/case-studies/practiceflow` (HIPAA-ready in 16 weeks)
   - `/contact` (one CTA at the end)
 - **Outline (H2 sections):**

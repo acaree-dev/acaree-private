@@ -6,7 +6,7 @@ const post: Post = {
   description:
     'A plain-language technical due diligence checklist for investors and startup programs: what to ask for, how to score risk, and when to bring in an outside team.',
   category: 'For startup programs',
-  publishedAt: '2027-01-20',
+  publishedAt: '2026-12-22',
   intro: [
     {
       type: 'paragraph',

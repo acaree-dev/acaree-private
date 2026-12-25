@@ -27,13 +27,13 @@ const steps = [
   {
     icon: BadgeDollarSign,
     title: 'You get paid',
-    body: 'We send you a referral fee. No caps, no fine print.',
+    body: 'We send you a referral fee: 15% on every invoice for the first 12 months, and 10% on every invoice after 12 months.',
   },
 ]
 
 const rewards = [
-  { title: 'Cash reward', body: 'A percentage of the first engagement (details on request).' },
-  { title: 'No limit', body: 'Refer as many founders as you want.' },
+  { title: '15% for the first 12 months', body: 'You get 15% on every invoice for the first 12 months.' },
+  { title: '10% after that', body: 'You get 10% on every invoice after 12 months.' },
   { title: 'Fast payment', body: 'Within 30 days of client onboarding.' },
 ]
 
@@ -47,7 +47,7 @@ const whoCanRefer = [
 
 const finePrint = [
   'Referral fee is paid after the client signs and completes onboarding',
-  'Fee structure available upon request',
+  '15% on every invoice for the first 12 months, and 10% on every invoice after 12 months',
   'No exclusivity — refer to us and others, we don\u2019t mind',
 ]
 
@@ -93,7 +93,7 @@ export default function ReferralPage() {
             <div>
               <SectionLabel>What you get</SectionLabel>
               <h2 className="mt-5 font-display text-4xl font-medium leading-[1.05] tracking-tight sm:text-5xl">
-                Generous, fast, and uncapped.
+                Generous, fast, and clear.
               </h2>
               <div className="mt-8 space-y-4">
                 {rewards.map((reward) => (
@@ -151,7 +151,7 @@ export default function ReferralPage() {
               </div>
             </div>
             <div className="rounded-2xl border border-border bg-card p-7">
-              <SectionLabel>Fine print (simple &amp; fair)</SectionLabel>
+              <SectionLabel>The terms, in plain words</SectionLabel>
               <ul className="mt-6 divide-y divide-border border-t border-border">
                 {finePrint.map((item) => (
                   <li key={item} className="flex items-start gap-3 py-3.5 text-sm text-muted-foreground">

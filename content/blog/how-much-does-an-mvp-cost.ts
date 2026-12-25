@@ -140,7 +140,7 @@ const post: Post = {
         },
         {
           type: 'paragraph',
-          text: 'You can also split a fixed price into monthly payments over up to **12 months** (terms and conditions apply). You start building now and pay as you go. You can see where each service starts on our [pricing page](/pricing).',
+          text: 'You can also split a fixed price into monthly payments over up to **12 months** (terms and conditions apply). You start building now and pay as you go. You can see where our core services start on our [pricing page](/pricing).',
         },
       ],
     },

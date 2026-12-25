@@ -17,7 +17,7 @@ export default function CaseStudiesIndex() {
     <main>
       <PageHero
         label="Case studies"
-        title="Real products. Real outcomes."
+        title="The full stories behind our work."
         subtitle="A closer look at how we build, launch, and scale with founders and programs. Filter by industry to find a story like yours."
         ctaLabel="Get a fixed quote"
       />

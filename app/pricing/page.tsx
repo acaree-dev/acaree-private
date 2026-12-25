@@ -153,7 +153,7 @@ export default function PricingPage() {
       <PageHero
         label="Pricing"
         title="Straight prices. Fixed before we start."
-        subtitle="No surprise quotes. No rising invoices. See where each service starts, choose how you want to pay, and get one fixed number before we begin."
+        subtitle="No surprise quotes. No rising invoices. See where our core services start, choose how you want to pay, and get one fixed number before we begin."
         ctaLabel="Get a fixed quote"
       />
 
@@ -176,7 +176,7 @@ export default function PricingPage() {
           <div className="max-w-2xl">
             <SectionLabel>Starting prices</SectionLabel>
             <h2 className="mt-5 font-display text-4xl font-medium tracking-tight sm:text-5xl">
-              Where each service starts.
+              Where our core services start.
             </h2>
             <p className="mt-4 leading-relaxed text-muted-foreground">
               These are starting points, not final quotes. After a short discovery call, we give
@@ -240,7 +240,7 @@ export default function PricingPage() {
           <div className="max-w-2xl">
             <SectionLabel>How you can pay</SectionLabel>
             <h2 className="mt-6 text-balance font-display text-3xl font-semibold tracking-tight sm:text-4xl">
-              Four simple models. All explained in plain words.
+              Three simple models. All explained in plain words.
             </h2>
           </div>
 

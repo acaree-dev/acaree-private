@@ -24,11 +24,11 @@ const studies = [
     tag: 'HealthTech',
     title: 'Carepro — From pandemic urgency to 32,000+ patients served',
     summary:
-      'A telehealth platform connecting doctors and patients, launched in 60 days and serving 32K+ users.',
-    stat: '32K+ users',
+      'A telehealth platform connecting doctors and patients, launched in 60 days and serving 32K+ patients.',
+    stat: '32K+ patients',
     stats: [
       { value: '60 days', label: 'MVP V1 launched' },
-      { value: '32K+', label: 'Users served' },
+      { value: '32K+', label: 'Patients served' },
       { value: '0', label: 'Downtime during upgrades' },
     ],
   },
@@ -81,7 +81,7 @@ export function CaseStudiesList() {
 
   return (
     <div>
-      <div className="flex flex-wrap gap-2" role="group" aria-label="Filter case studies by industry">
+      <div className="flex flex-wrap gap-2" role="group" aria-label="Filter case studies">
         {filters.map((filter) => {
           const isActive = active === filter
           return (
