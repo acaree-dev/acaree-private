@@ -21,7 +21,7 @@ const defaultItems: Testimonial[] = [
   },
   {
     quote:
-      'For our cohort, Acaree is the technical safety net we always wished we had. De-risks every cheque we write.',
+      'Our partnership with Acaree has been invaluable. Their technical expertise gave us a safety net and lowered the risk in our investments and commitments.',
     name: 'TGO Accelerator',
     role: 'Program Director',
   },
