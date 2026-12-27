@@ -92,7 +92,7 @@ const services = [
 
 const process = [
   { step: '01', title: 'Discovery', body: 'We learn your product, your market, and your goals.' },
-  { step: '02', title: 'Build', body: 'We design, develop, and deploy — with a working demo every week.' },
+  { step: '02', title: 'Build', body: 'We design, develop, and deploy — and keep you updated in one shared tracker.' },
   {
     step: '03',
     title: 'Launch',

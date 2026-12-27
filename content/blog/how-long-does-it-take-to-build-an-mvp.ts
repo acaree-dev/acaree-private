@@ -32,7 +32,7 @@ const post: Post = {
         },
         {
           type: 'paragraph',
-          text: 'At Acaree, MVP builds start at **$3,000**. You get one fixed quote before we start, a working demo every week, and the code lives in your repository from day one.',
+          text: 'At Acaree, MVP builds start at **$3,000**. You get one fixed quote before we start, and the code lives in your repository from day one.',
         },
         {
           type: 'paragraph',
@@ -82,7 +82,7 @@ const post: Post = {
           items: [
             '**One clear goal.** The first version does one job well for one main type of user.',
             '**A short must-have list.** You agree what is in the first version, and what waits for later.',
-            '**A working demo every week.** You see the product, not a report about it. Problems show up early, while they are cheap to fix.',
+            '**Progress you can see.** Working demos as the build moves on, and one shared tracker you can open at any time. Problems show up early, while they are cheap to fix.',
             '**Fast answers.** When the team asks a question, you answer it in a day or two, not a week.',
             '**Code in your repository from day one.** Nothing is locked away. You can see the work as it grows.',
           ],
@@ -117,7 +117,7 @@ const post: Post = {
         {
           type: 'callout',
           title: 'Why MVPs take longer than planned',
-          text: 'Often the plan was too big for the time, or the team did not show real progress each week. A weekly working demo is the simplest way to see the truth early.',
+          text: 'Often the plan was too big for the time, or the team did not show real progress each week. Ask for a working demo at each stage. It is the simplest way to see the truth early.',
         },
         {
           type: 'paragraph',

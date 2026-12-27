@@ -97,7 +97,7 @@ const post: Post = {
           ordered: true,
           start: 6,
           items: [
-            '**Will I see a working demo every week?** You want to see the product, not a slide deck about it. A weekly demo shows real progress and lets you catch problems early. At Acaree, you get a working demo every week, plus one shared tracker you can open at any time.',
+            '**Will I see a working demo, or only reports?** You want to see the product, not a slide deck about it. Working demos show real progress and let you catch problems early. Ask how often you will see the product. At Acaree, you get working demos as the build moves on, plus one shared tracker you can open at any time.',
             '**Who do I talk to, and how fast do you reply?** One senior person who works on your product beats a chain of account managers. Ask how fast the team answers a request. At Acaree, every request is written down and answered within 24 hours, and you talk to the senior engineer doing the work. You can read more about [our team](/company).',
           ],
         },

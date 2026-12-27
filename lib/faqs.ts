@@ -41,6 +41,6 @@ export const faqs = [
   },
   {
     q: 'How do you keep me updated without me chasing you?',
-    a: 'You get a working demo every week, and one shared tracker you can open at any time. Every request is written down and answered within 24 hours. You also have one senior engineer as your direct contact.',
+    a: 'You get one shared tracker you can open at any time, and working demos as the build moves on. Every request is written down and answered within 24 hours. You also have one senior engineer as your direct contact.',
   },
 ]

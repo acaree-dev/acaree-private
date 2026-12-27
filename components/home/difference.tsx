@@ -10,7 +10,7 @@ const pillars = [
   {
     icon: Gauge,
     title: 'We ship at startup speed',
-    body: 'A working demo every week, not quarterly milestones. We move at the pace your investors and users expect — because we’ve been there.',
+    body: 'A shared tracker you can open any time, and working demos as the build moves on — not quarterly milestones. We move at the pace your investors and users expect — because we’ve been there.',
   },
   {
     icon: Handshake,

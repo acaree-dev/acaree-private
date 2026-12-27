@@ -51,12 +51,12 @@ Publish on the dates below (both are Wednesdays). Move a date if needed, but kee
   1. The short answer
   2. Questions about price (Is it fixed? What changes it? What is free?)
   3. Questions about ownership (Whose repository? Whose accounts? How do I leave?)
-  4. Questions about how they work (Weekly demo? Who do I talk to? How fast do you reply?)
+  4. Questions about how they work (Will I see working demos? Who do I talk to? How fast do you reply?)
   5. Questions about proof (Show me a product you built. What went wrong before?)
   6. Questions about after launch (What happens when I want to stop or hire my own team?)
   7. Red flags to watch for
   8. Next step
-- **Facts to use (from the site only):** fixed quote before start, small changes are free, reply within 24 hours, weekly working demo, code in your repository on day 1, no exit fee, quote within 3 days after a 30-minute call, TGO audit of 13 startups.
+- **Facts to use (from the site only):** fixed quote before start, small changes are free, reply within 24 hours, working demos during the build, code in your repository on day 1, no exit fee, quote within 3 days after a 30-minute call, TGO audit of 13 startups.
 - **CTA:** "Get one fixed quote before you commit." → button: Get a fixed quote → `/contact`.
 
 ## Post 4 — How to check the tech of your portfolio
@@ -115,12 +115,12 @@ Publish on the dates below (both are Wednesdays). Move a date if needed, but kee
 - **Outline (H2 sections):**
   1. The short answer (6–12 weeks, depending on scope)
   2. What makes a build shorter or longer (user roles, payments, integrations, rules and data, how much you build now)
-  3. What a 6-week build looks like (small scope, weekly demo, clear decisions)
+  3. What a 6-week build looks like (small scope, visible progress, clear decisions)
   4. What slows a build down (changing scope, unclear decisions, waiting on accounts and data, rebuilding a weak base)
   5. Two real timelines (Carepro 60 days; PracticeFlow 16 weeks)
   6. How to scope your MVP (must-have list vs later list)
   7. Next step
-- **Facts to use:** 6–12 weeks, weekly working demo, code in your repository day 1, fixed quote, Carepro and PracticeFlow numbers. Do not promise 6 weeks for every product.
+- **Facts to use:** 6–12 weeks, working demos during the build, code in your repository day 1, fixed quote, Carepro and PracticeFlow numbers. Do not promise 6 weeks for every product.
 - **CTA:** "Get one fixed quote before you commit." → button: Get a fixed quote → `/contact`.
 
 ## Post 6 — Who owns your code?
@@ -182,11 +182,11 @@ Publish on the dates below (both are Wednesdays). Move a date if needed, but kee
   2. Signs it is time to change (slow changes, rising quotes, no demos, no access)
   3. Step 1: get access to everything (repository, hosting, domains, accounts, database, docs)
   4. Step 2: find out what you have (a short tech audit)
-  5. Step 3: plan the handover without breaking the product (small steps, weekly releases)
+  5. Step 3: plan the handover without breaking the product (small steps, no broken releases)
   6. Step 4: choose the next team (link to the agency questions post)
   7. A real example (StockUp rebuilt while releases kept going out; TGO findings)
   8. Next step
-- **Facts to use:** TGO audit findings (agency dependency, vendor lock-in, unsustainable AI costs, compliance gaps), StockUp zero broken releases and passed Series A due diligence, audit from $1,000, scaling from $2,500 per project, weekly demos, fixed quote. Do not invent timelines for handovers.
+- **Facts to use:** TGO audit findings (agency dependency, vendor lock-in, unsustainable AI costs, compliance gaps), StockUp zero broken releases and passed Series A due diligence, audit from $1,000, scaling from $2,500 per project, working demos during the build, fixed quote. Do not invent timelines for handovers.
 - **CTA:** "Find the weak points before they cost you." → button: Get a fixed quote → `/contact`.
 
 ## Post 8 — What does a fractional CTO do?

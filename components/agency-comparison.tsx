@@ -18,9 +18,9 @@ const comparison = [
     acaree: 'One fixed quote before we start. If we missed something, that is on us.',
   },
   {
-    row: 'How often you see progress',
+    row: 'How you see progress',
     agency: 'Monthly reports and slide decks.',
-    acaree: 'A working demo every week. You see the product, not a status update.',
+    acaree: 'One shared tracker you can open any time, and working demos as the build moves on. You see the product, not a status update.',
   },
   {
     row: 'Who owns the code',

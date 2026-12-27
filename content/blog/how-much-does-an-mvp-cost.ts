@@ -36,7 +36,7 @@ const post: Post = {
         },
         {
           type: 'paragraph',
-          text: 'Most builds take **6 to 12 weeks**. You see a working demo every week, and the code lives in your repository from day one.',
+          text: 'Most builds take **6 to 12 weeks**. You see working demos as the build moves on, and the code lives in your repository from day one.',
         },
         {
           type: 'callout',
@@ -156,7 +156,7 @@ const post: Post = {
           type: 'list',
           items: [
             '**Is the price fixed, or can it grow?** A fixed quote should not change unless you ask for new work.',
-            '**Will I see a working demo every week, or a slide deck?** You should see the product, not slides about it.',
+            '**Will I see a working demo, or a slide deck?** You should see the product as it grows, not slides about it.',
             '**Does the code live in my repository from day one?** If the answer is no, ask why.',
             '**Who do I talk to when I have a question?** You want the person doing the work, not a chain of managers.',
             '**What happens if I want to stop?** You should leave with the code, the accounts, and the documentation. No exit fee.',

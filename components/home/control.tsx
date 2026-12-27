@@ -9,8 +9,8 @@ const items = [
   },
   {
     icon: MonitorPlay,
-    title: 'You see progress every week',
-    body: 'A working demo and one shared tracker. You never have to ask what is happening with your money.',
+    title: 'You always see progress',
+    body: 'Working demos as the build moves on, and one shared tracker you can open any time. You never have to ask what is happening with your money.',
   },
   {
     icon: DoorOpen,

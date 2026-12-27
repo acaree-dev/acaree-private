@@ -41,7 +41,7 @@ export function Hero() {
         <dl className="mt-16 grid grid-cols-2 border-t border-border sm:mt-20 sm:grid-cols-4">
           {[
             { value: 'Day 1', label: 'Code in your repo' },
-            { value: 'Weekly', label: 'Working demo' },
+            { value: '24 h', label: 'Reply to every request' },
             { value: '6–12 wk', label: 'Idea to launch' },
             { value: '$3,000', label: 'MVP starting price' },
           ].map((stat) => (

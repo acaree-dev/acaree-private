@@ -1,4 +1,4 @@
-import { Clock, Code2, KeyRound, LogOut, MonitorPlay, UserRound } from 'lucide-react'
+import { Clock, Code2, FileSignature, KeyRound, LogOut, UserRound } from 'lucide-react'
 import { Container, SectionLabel } from '@/components/section'
 
 const commitments = [
@@ -27,10 +27,10 @@ const commitments = [
     body: 'If you want to leave, you leave with everything. Code, accounts, and documentation. No exit fee.',
   },
   {
-    icon: MonitorPlay,
-    value: 'Weekly',
-    title: 'A working demo',
-    body: 'You see the product every week, not a slide deck. You always know what your money is doing.',
+    icon: FileSignature,
+    value: '3 days',
+    title: 'A fixed quote',
+    body: 'After a 30-minute call, you get one fixed price and timeline. It only changes if you ask for new work.',
   },
   {
     icon: UserRound,

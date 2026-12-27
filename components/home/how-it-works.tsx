@@ -15,9 +15,9 @@ const steps = [
   },
   {
     step: '03',
-    title: 'Weekly build demo',
-    body: 'We start in your repo on day 1. Each week you see a working demo, and every request is written down and answered in 24 hours.',
-    deliverable: 'A working product to try every week. Small changes are free.',
+    title: 'Build in your repo',
+    body: 'We start in your repo on day 1. You see working demos as the build moves on, and every request is written down and answered in 24 hours.',
+    deliverable: 'A working product you can try, and small changes are free.',
   },
   {
     step: '04',

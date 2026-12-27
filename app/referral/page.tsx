@@ -7,7 +7,7 @@ import {
   FileSignature,
   Handshake,
   KeyRound,
-  MonitorPlay,
+  ListChecks,
   Share2,
   ShieldCheck,
 } from 'lucide-react'
@@ -68,9 +68,9 @@ const promises = [
     body: 'Code, accounts, data, and IP belong to the founder. No lock-in, no exit fee.',
   },
   {
-    icon: MonitorPlay,
-    title: 'A working demo every week',
-    body: 'The founder sees the real product every week, not a slide deck.',
+    icon: ListChecks,
+    title: 'Small changes are free',
+    body: 'The founder writes each request in one shared tracker and gets an answer within 24 hours.',
   },
 ]
 

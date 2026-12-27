@@ -43,7 +43,7 @@ const plans = [
     includes: [
       'A working product real users can use',
       'Scalable foundation from day one',
-      'Weekly working demos',
+      'One shared tracker you can open any time',
       'Code and accounts in your name',
       'One fixed quote before we start',
     ],
