@@ -19,7 +19,7 @@ import { pageMetadata } from '@/lib/seo'
 export const metadata: Metadata = pageMetadata({
   title: 'Refer a Founder — Acaree Referral Program',
   description:
-    'Know a founder who needs a tech partner? Refer them to Acaree with confidence. Every founder referred to us so far is happy with us. Earn 15% on every invoice for the first 12 months, and 10% after.',
+    'Refer a founder to Acaree and earn 15% on every invoice for the first 12 months, and 10% after. Every founder referred to us so far is happy with us.',
   path: '/referral',
 })
 

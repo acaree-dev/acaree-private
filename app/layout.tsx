@@ -22,7 +22,7 @@ const newsreader = Newsreader({
   display: 'swap',
 })
 
-const homeTitle = 'Acaree — Your technical co-founder from day one'
+const homeTitle = 'Acaree — MVP Development & Fractional CTO for Startups'
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -79,6 +79,12 @@ export default function RootLayout({
                 logo: `${siteUrl}/Acaree-Transparent.png`,
                 description: defaultDescription,
                 email: 'ak@acaree.co',
+                contactPoint: {
+                  '@type': 'ContactPoint',
+                  contactType: 'sales',
+                  email: 'ak@acaree.co',
+                  url: `${siteUrl}/contact`,
+                },
                 sameAs: ['https://linkedin.com/company/acaree'],
               },
               {

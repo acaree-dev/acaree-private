@@ -4,11 +4,13 @@ import { ShieldCheck, Boxes, LifeBuoy, Check, ArrowRight, FileSearch } from 'luc
 import { PageHero } from '@/components/page-hero'
 import { CtaBand } from '@/components/cta-band'
 import { Testimonials } from '@/components/testimonials'
+import { StructuredData } from '@/components/structured-data'
+import { GuidesLinks } from '@/components/guides-links'
 import { Container, SectionLabel } from '@/components/section'
-import { pageMetadata } from '@/lib/seo'
+import { breadcrumbJsonLd, pageMetadata } from '@/lib/seo'
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Partner with Acaree — Startup Programs',
+  title: 'Startup Programs: Tech Due Diligence & MVP Builds — Acaree',
   description:
     'Your portfolio\u2019s technical safety net. Acaree evaluates, builds, and strengthens the tech of your cohorts — so every investment has a fighting chance.',
   path: '/startup-programs',
@@ -223,6 +225,23 @@ export default function StartupProgramsPage() {
           </div>
         </Container>
       </section>
+
+      <StructuredData
+        data={breadcrumbJsonLd([
+          { name: 'Home', path: '/' },
+          { name: 'Startup Programs', path: '/startup-programs' },
+        ])}
+      />
+
+      <GuidesLinks
+        slugs={[
+          'how-to-check-the-tech-of-your-portfolio',
+          'what-technical-due-diligence-checks',
+          'how-much-does-an-mvp-cost',
+        ]}
+        label="Guides from our blog"
+        title="Check the tech before you write the cheque."
+      />
 
       <Testimonials
         label="Testimonials"

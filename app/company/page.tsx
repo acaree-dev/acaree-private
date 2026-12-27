@@ -15,9 +15,9 @@ import { Container, SectionLabel } from '@/components/section'
 import { pageMetadata } from '@/lib/seo'
 
 export const metadata: Metadata = pageMetadata({
-  title: 'About Acaree — The team behind your product',
+  title: 'About Acaree — Fractional CTO & MVP Team for Startups',
   description:
-    'A senior tech team with more than 5 years of building startups from the ground up. We act as your fractional CTO and full-stack engineering team.',
+    'A senior tech team with more than 5 years of building startups from the ground up. We act as your fractional CTO and full-stack engineering team for early-stage founders and startup programs.',
   path: '/company',
 })
 

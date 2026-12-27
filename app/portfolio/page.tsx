@@ -7,9 +7,9 @@ import { Container, SectionLabel } from '@/components/section'
 import { pageMetadata } from '@/lib/seo'
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Our Work — Acaree Portfolio',
+  title: 'Portfolio: Startups We Built & Scaled — Acaree',
   description:
-    'Startups we have built, scaled, and supported. From MVP to market — see what we built, what changed, and what the founders say.',
+    'Startups we have built, scaled, and supported — from MVP to market. See what we built, what changed, and what the founders say about working with Acaree.',
   path: '/portfolio',
 })
 

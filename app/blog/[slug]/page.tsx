@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import { ArrowRight } from 'lucide-react'
 import { CtaBand } from '@/components/cta-band'
 import { SectionLabel, Container } from '@/components/section'
 import { StructuredData } from '@/components/structured-data'
@@ -67,6 +69,9 @@ export default async function BlogPostPage({
 
   const readingMinutes = getReadingMinutes(post)
   const postUrl = `${siteUrl}/blog/${post.slug}`
+  const relatedPosts = getAllPosts()
+    .filter((other) => other.slug !== post.slug)
+    .slice(0, 3)
 
   const articleJsonLd = {
     '@context': 'https://schema.org',
@@ -79,6 +84,7 @@ export default async function BlogPostPage({
     inLanguage: 'en',
     url: postUrl,
     mainEntityOfPage: { '@type': 'WebPage', '@id': postUrl },
+    isPartOf: { '@type': 'Blog', '@id': `${siteUrl}/blog#blog` },
     image: [`${siteUrl}${ogImage.url}`],
     author: { '@type': 'Organization', name: siteName, url: siteUrl },
     publisher: {
@@ -161,6 +167,37 @@ export default async function BlogPostPage({
           </div>
         </Container>
       </article>
+
+      {relatedPosts.length > 0 && (
+        <section className="border-t border-border py-16 sm:py-20">
+          <Container>
+            <SectionLabel>Keep reading</SectionLabel>
+            <h2 className="mt-5 font-display text-3xl font-medium tracking-tight sm:text-4xl">
+              More guides for founders who build.
+            </h2>
+            <div className="mt-10 grid gap-x-10 md:grid-cols-3">
+              {relatedPosts.map((related) => (
+                <Link
+                  key={related.slug}
+                  href={`/blog/${related.slug}`}
+                  className="group flex flex-col border-t border-border py-6"
+                >
+                  <span className="text-[11px] font-semibold uppercase tracking-[0.16em] text-accent">
+                    {related.category}
+                  </span>
+                  <h3 className="mt-3 font-display text-xl font-medium leading-snug tracking-tight group-hover:text-accent">
+                    {related.title}
+                  </h3>
+                  <span className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-foreground group-hover:text-accent">
+                    Read the guide
+                    <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </Container>
+        </section>
+      )}
 
       <CtaBand
         title={post.cta?.title ?? 'Get one fixed quote before you commit.'}

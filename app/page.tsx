@@ -14,7 +14,7 @@ import type { Metadata } from 'next'
 import { defaultDescription, pageMetadata } from '@/lib/seo'
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Acaree — Your technical co-founder from day one',
+  title: 'Acaree — MVP Development & Fractional CTO for Startups',
   description: defaultDescription,
   path: '/',
 })

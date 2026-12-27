@@ -19,12 +19,14 @@ import { CtaLink } from '@/components/cta-link'
 import { AgencyComparison } from '@/components/agency-comparison'
 import { Commitments } from '@/components/commitments'
 import { Container, SectionLabel } from '@/components/section'
-import { pageMetadata } from '@/lib/seo'
+import { StructuredData } from '@/components/structured-data'
+import { GuidesLinks } from '@/components/guides-links'
+import { breadcrumbJsonLd, pageMetadata, siteUrl } from '@/lib/seo'
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Pricing — Acaree',
+  title: 'Pricing: MVP Builds from $3,000 & Fractional CTO — Acaree',
   description:
-    'Clear starting prices for MVP builds, fractional CTO, scaling, and technical audits. One fixed quote before we start. Payment plans up to 12 months.',
+    'Starting prices: MVP builds from $3,000, fractional CTO from $1,500/month, scaling from $2,500 per project, and technical audits from $1,000. One fixed quote.',
   path: '/pricing',
 })
 
@@ -99,6 +101,25 @@ const plans = [
     note: 'Price depends on the size of the product and how many startups we review.',
   },
 ]
+
+const pricingJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'OfferCatalog',
+  name: 'Acaree services and starting prices',
+  url: `${siteUrl}/pricing`,
+  itemListElement: plans.map((plan) => ({
+    '@type': 'Offer',
+    itemOffered: {
+      '@type': 'Service',
+      name: plan.title,
+      description: plan.body,
+    },
+    price: plan.price.replace(/[^0-9]/g, ''),
+    priceCurrency: 'USD',
+    url: `${siteUrl}/pricing`,
+    seller: { '@id': `${siteUrl}/#organization` },
+  })),
+}
 
 const models = [
   {
@@ -400,6 +421,24 @@ export default function PricingPage() {
           </p>
         </Container>
       </section>
+
+      <StructuredData data={pricingJsonLd} />
+      <StructuredData
+        data={breadcrumbJsonLd([
+          { name: 'Home', path: '/' },
+          { name: 'Pricing', path: '/pricing' },
+        ])}
+      />
+
+      <GuidesLinks
+        slugs={[
+          'how-much-does-an-mvp-cost',
+          'how-long-does-it-take-to-build-an-mvp',
+          'what-technical-due-diligence-checks',
+        ]}
+        label="Guides from our blog"
+        title="Understand the price before you ask."
+      />
 
       <CtaBand
         title="Get one fixed quote before you commit."

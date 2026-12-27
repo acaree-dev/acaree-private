@@ -5,12 +5,13 @@ import { CtaBand } from '@/components/cta-band'
 import { CtaLink } from '@/components/cta-link'
 import { Container, SectionLabel } from '@/components/section'
 import { StructuredData } from '@/components/structured-data'
-import { pageMetadata, siteUrl } from '@/lib/seo'
+import { GuidesLinks } from '@/components/guides-links'
+import { breadcrumbJsonLd, pageMetadata, siteUrl } from '@/lib/seo'
 
 export const metadata: Metadata = pageMetadata({
-  title: 'What We Build — Acaree Services',
+  title: 'MVP Development, Fractional CTO & Technical Audits — Acaree',
   description:
-    'Full-stack technical partnership from zero to scale: MVP development, fractional CTO, scaling & product evolution, technical audits, and tech team hiring.',
+    'Acaree builds MVPs for non-technical founders from $3,000 in 6–12 weeks, acts as your fractional CTO, scales your product, and runs technical audits.',
   path: '/services',
 })
 
@@ -120,6 +121,12 @@ export default function ServicesPage() {
   return (
     <main>
       <StructuredData data={servicesJsonLd} />
+      <StructuredData
+        data={breadcrumbJsonLd([
+          { name: 'Home', path: '/' },
+          { name: 'Services', path: '/services' },
+        ])}
+      />
       <PageHero
         label="Our services"
         title="Full-stack technical partnership, from zero to scale."
@@ -238,6 +245,16 @@ export default function ServicesPage() {
           </div>
         </Container>
       </section>
+
+      <GuidesLinks
+        slugs={[
+          'how-much-does-an-mvp-cost',
+          'how-long-does-it-take-to-build-an-mvp',
+          '10-questions-to-ask-a-development-agency',
+        ]}
+        label="Guides from our blog"
+        title="Plan your build with clear answers."
+      />
 
       <CtaBand title="Ready to build?" ctaLabel="Get a fixed quote" />
     </main>

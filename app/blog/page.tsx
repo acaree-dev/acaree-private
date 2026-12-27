@@ -6,13 +6,13 @@ import { CtaBand } from '@/components/cta-band'
 import { Container, SectionLabel } from '@/components/section'
 import { StructuredData } from '@/components/structured-data'
 import { formatPostDate, getAllPosts, getReadingMinutes } from '@/lib/blog'
-import { pageMetadata, siteUrl } from '@/lib/seo'
+import { breadcrumbJsonLd, pageMetadata, siteUrl } from '@/lib/seo'
 
 const blogDescription =
   'Practical guides for non-technical founders and startup programs: MVP cost, choosing a tech partner, and launching your product in plain words.'
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Blog: Plain Answers for Founders — Acaree',
+  title: 'Blog: MVP Cost, Tech Partners & Startup Guides — Acaree',
   description: blogDescription,
   path: '/blog',
 })
@@ -23,6 +23,7 @@ export default function BlogPage() {
   const blogJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Blog',
+    '@id': `${siteUrl}/blog#blog`,
     name: 'Acaree Blog',
     description: blogDescription,
     url: `${siteUrl}/blog`,
@@ -39,6 +40,12 @@ export default function BlogPage() {
   return (
     <main>
       <StructuredData data={blogJsonLd} />
+      <StructuredData
+        data={breadcrumbJsonLd([
+          { name: 'Home', path: '/' },
+          { name: 'Blog', path: '/blog' },
+        ])}
+      />
 
       <PageHero
         label="Blog"

@@ -9,7 +9,7 @@ import { faqs } from '@/lib/faqs'
 import { pageMetadata } from '@/lib/seo'
 
 export const metadata: Metadata = pageMetadata({
-  title: "Let's Build Something Great — Contact Acaree",
+  title: 'Contact Acaree — Get a Fixed Quote for Your MVP',
   description:
     'Tell us about your product, your timeline, and your budget. We\u2019ll get back to you within 24 hours.',
   path: '/contact',

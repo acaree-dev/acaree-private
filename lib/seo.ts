@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 // Set NEXT_PUBLIC_SITE_URL in your hosting environment if the live domain changes.
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://acaree.co').replace(/\/+$/, '')
+export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.acaree.co').replace(/\/+$/, '')
 
 export const siteName = 'Acaree'
 
@@ -13,7 +13,7 @@ export const ogImage = {
 }
 
 export const defaultDescription =
-  'Acaree is an embedded tech partner for early-stage startups. We build, launch, and scale your product — as your fractional CTO and full-stack engineering team.'
+  'Acaree builds MVPs from $3,000, acts as your fractional CTO, and runs technical audits for early-stage startups and startup programs. One fixed quote before we start.'
 
 export function absoluteUrl(path: string) {
   return path === '/' ? siteUrl : `${siteUrl}${path.startsWith('/') ? path : `/${path}`}`
