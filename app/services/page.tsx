@@ -210,9 +210,11 @@ export default function ServicesPage() {
               Equity means we take part of the payment in shares, only if both sides agree.
             </p>
             <p className="mt-4 max-w-3xl leading-relaxed text-[#c4c5c9]">
-              Our builds start at $3,000 for a scalable MVP. We agree one fixed quote before we
-              start — if we missed something, that is on us. You can also split the price into
-              monthly payments over up to 12 months (terms and conditions apply).
+              Our builds start at $3,000 for a scalable MVP. That price covers the MVP build only.
+              Fractional CTO work is priced separately, paid monthly or partly in shares. We agree
+              one fixed quote before we start — if we missed something, that is on us. You can also
+              split the price into monthly payments over up to 12 months (terms and conditions
+              apply).
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               {['Fixed-price', 'Monthly retainer', 'Equity', 'Hybrid'].map((model) => (

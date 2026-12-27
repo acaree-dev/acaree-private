@@ -58,19 +58,19 @@ const programTestimonials = [
   {
     quote:
       'Acaree\u2019s diligence caught architecture risks we would have missed. It changed how we evaluate technical founders.',
-    name: 'Rachel Adeyemi',
+    name: 'R. Adeyemi',
     role: 'Managing Partner, Northbridge Seed Fund',
   },
   {
     quote:
       'Having a technical partner on call for the whole cohort raised our launch rate meaningfully.',
-    name: 'Tomás Herrera',
+    name: 'T. Herrera',
     role: 'Accelerator Director, LaunchPad Global',
   },
   {
     quote:
       'They operate like an extension of our team — founder-friendly, fast, and genuinely senior.',
-    name: 'Aisha Bennett',
+    name: 'A. Bennett',
     role: 'Program Lead, Meridian Corporate Incubator',
   },
 ]

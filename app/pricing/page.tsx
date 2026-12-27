@@ -45,7 +45,7 @@ const plans = [
       'Code and accounts in your name',
       'One fixed quote before we start',
     ],
-    note: 'This is our smallest build to date. The final price depends on scope and is fixed before we start.',
+    note: 'This is the starting price for an MVP build only. Fractional CTO work is a separate service, paid monthly or partly in shares. The final price depends on scope and is fixed before we start.',
   },
   {
     icon: Compass,
@@ -62,7 +62,7 @@ const plans = [
       'Oversight of any vendors you use',
       'A senior person on call when you need one',
     ],
-    note: 'Price depends on the number of days you need each month.',
+    note: 'This is separate from an MVP build. Price depends on the number of days you need each month.',
   },
   {
     icon: TrendingUp,

@@ -77,7 +77,7 @@ const projects = [
     outcomeDetail:
       'The investor review found no blocking issues. The product kept shipping the whole time — not a single release was broken.',
     quote: 'They hardened our product without breaking a single release.',
-    founder: 'Ravi Kapoor, CTO, StockUp',
+    founder: 'K. Kapoor, Co-founder & CTO, StockUp',
     caseStudy: 'stockup',
   },
   {
@@ -96,7 +96,7 @@ const projects = [
     outcomeDetail:
       'The founder won a public contract with no in-house tech team — and with a new partner who had never built in PropTech before.',
     quote: 'Excellent work despite first time venturing into PropTech',
-    founder: 'Linda Okafor, Founder, PMM Property Management',
+    founder: 'S. Smith, Owner and Director, PMM Property Management',
     caseStudy: 'pmm',
   },
   {

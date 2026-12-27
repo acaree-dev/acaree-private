@@ -22,8 +22,8 @@ const defaultItems: Testimonial[] = [
   {
     quote:
       'For our cohort, Acaree is the technical safety net we always wished we had. De-risks every cheque we write.',
-    name: 'James Whitfield',
-    role: 'Program Director, TGO Accelerator',
+    name: 'TGO Accelerator',
+    role: 'Program Director',
   },
 ]
 
