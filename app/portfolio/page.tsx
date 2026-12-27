@@ -139,7 +139,7 @@ const stats = [
   { value: '10+', label: 'Startups launched', source: 'Our client portfolio' },
   { value: '50+', label: 'Startups assessed', source: 'Includes 13 in the TGO cohort' },
   { value: '$5M+', label: 'Raised by our clients', source: 'Reported by clients after launch' },
-  { value: '92%', label: 'Client retention', source: '12 of 13 clients in the last 3 years' },
+  { value: '94%', label: 'Client retention', source: 'Over the last 5 years' },
 ]
 
 const industries = ['HealthTech', 'B2B SaaS', 'PropTech', 'SportsTech', 'EdTech']

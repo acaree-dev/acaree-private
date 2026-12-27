@@ -19,9 +19,9 @@ const stats = [
     source: 'Reported by clients after launch',
   },
   {
-    value: '92%',
+    value: '94%',
     label: 'Client retention',
-    source: '12 of 13 clients in the last 3 years',
+    source: 'Over the last 5 years',
   },
 ]
 

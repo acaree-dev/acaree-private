@@ -1,7 +1,7 @@
 export const faqs = [
   {
     q: 'What stage startups do you work with?',
-    a: 'Pre-seed and seed stage founders who don\u2019t have a technical team yet — but are ready to build.',
+    a: 'Mostly pre-seed and seed stage founders who don\u2019t have a technical team yet — but are ready to build. We have also worked with startups up to Series A, and with programs and investors who need technical audits.',
   },
   {
     q: 'How much does it cost?',

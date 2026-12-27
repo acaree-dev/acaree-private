@@ -23,7 +23,7 @@ const offerings = [
   {
     icon: Boxes,
     title: 'Embedded Tech Partnership for Cohorts',
-    body: 'Make us your preferred (or exclusive) technical partner. Your founders get a dedicated team that builds their MVP, scales their product, and acts as fractional CTO — all at startup-friendly terms.',
+    body: 'Make us your preferred technical partner. Your founders get a dedicated team that builds their MVP, scales their product, and acts as fractional CTO — all at startup-friendly terms.',
   },
   {
     icon: LifeBuoy,
@@ -42,7 +42,7 @@ const reasons = [
 const models = [
   {
     title: 'Preferred Partner',
-    body: 'We become your go-to tech partner. Your founders get exclusive rates and priority onboarding.',
+    body: 'We become your go-to tech partner. Your founders get a small discount, priority onboarding, and easier approval for payment plans up to 12 months.',
   },
   {
     title: 'Due Diligence Partner',

@@ -95,7 +95,7 @@ const process = [
   {
     step: '03',
     title: 'Launch',
-    body: 'We support your go-to-market and handle post-launch fixes.',
+    body: 'We help you launch and handle post-launch fixes.',
   },
   {
     step: '04',
